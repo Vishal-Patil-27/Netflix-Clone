@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Watch movies and TV shows online.">
+
+    <title>Netflix India - Watch Shows Online</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="/Client/Assets/Icons/Logo/02. N Icon.png" type="image/png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/Client/Assets/CSS/Inside/0. HomePreniumPage.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- JavaScript -->
+    <script src="/Client/Assets/JS/Inside/0. HomePreniumPage.js" defer></script>
+</head>
+
+<body id="home">
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <!-- BRAND LOGO -->
+            <a href="/Client/Pages/Inside/0. HomePreniumPage.html"
+                class="brand"
+                aria-label="Netflix homepage">
+
+                <img src="/Client/Assets/Icons/Logo/01. Icon .png"
+                    alt="Netflix"
+                    id="logoN">
+
+            </a>
+
+
+            <!-- NAVIGATION -->
+            <nav class="primary-navigation" aria-label="Main navigation">
+
+                <ul class="navigation-list">
+
+                    <li>
+                        <a href="#home" aria-current="page">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="#trending-now">TV Shows</a>
+                    </li>
+
+                    <li>
+                        <a href="#movies">Movies</a>
+                    </li>
+
+                    <li>
+                        <a href="#trending-now">New &amp; Popular</a>
+                    </li>
+
+                    <li>
+                        <a href="#my-list">My List</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- HEADER ACTIONS -->
+            <div class="header-actions">
+
+                <!-- SEARCH FORM -->
+                <form class="SearchControll"
+                    id="movie-search-form"
+                    role="search">
+
+                    <label class="visually-hidden" for="movie-search">
+                        Search movies and shows
+                    </label>
+
+                    <input
+                        type="search"
+                        placeholder="Search movies and shows..."
+                        id="movie-search"
+                        name="search"
+                        autocomplete="off"
+                        aria-controls="movie-results"
+                    >
+
+                    <button
+                        type="submit"
+                        id="sch"
+                        aria-label="Search titles">
+
+                        🔍
+
+                    </button>
+
+                </form>
+
+
+                <!-- LANGUAGE SELECTOR -->
+                <div class="language-control">
+
+                    <img
+                        src="/Client/Assets/Icons/Icons/Lanuage Icon.png"
+                        alt=""
+                        class="language-icon">
+
+                    <label for="header-language" class="visually-hidden">
+                        Select language
+                    </label>
+
+                    <select name="header-language" id="header-language">
+
+                        <option value="en">English</option>
+
+                        <option value="hi">हिन्दी</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- PROFILE -->
+                <a href="/Client/Pages/Inside/02. ProfileSection.html"
+                    class="profile">
+
+                    Profile
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================
+             WOW IMAGE SLIDER
+        ================================== -->
+
+        <section class="wowSlider" aria-label="Featured titles">
+
+            <div class="sliderPostr" aria-live="off">
+
+                <img
+                    src="/Client/Assets/Images/Wow Slider/01.avif"
+                    alt="Featured Movie"
+                    class="slider-image active">
+
+                <img
+                    src="/Client/Assets/Images/Wow Slider/0.webp"
+                    alt="Ramayan"
+                    class="slider-image">
+
+                <img
+                    src="/Client/Assets/Images/Wow Slider/02.webp"
+                    alt="Titanic"
+                    class="slider-image">
+
+                <img
+                    src="/Client/Assets/Images/Wow Slider/04.webp"
+                    alt="Deool Band 2"
+                    class="slider-image">
+
+                <img
+                    src="/Client/Assets/Images/Wow Slider/05.webp"
+                    alt="Solder Surya"
+                    class="slider-image">
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             SEARCH STATUS
+        ================================== -->
+
+        <p
+            id="search-status"
+            class="search-status"
+            role="status"
+            aria-live="polite">
+        </p>
+
+
+        <!-- =================================
+             MOVIE SEARCH RESULTS CONTAINER
+        ================================== -->
+
+        <div id="movie-results" class="movie-results">
+
+
+            <!-- =================================
+                 TRENDING NOW
+            ================================== -->
+
+            <section class="trendingNow" id="trending-now">
+
+                <h2 class="section-title">Trending Now</h2>
+
+                <div class="movieList">
+
+                    <a href="/Client/Pages/MovieSides/01. Ramayana.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/01. Ramayan Poster.jpg"
+                            alt="Ramayan">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/02. Chhaava.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/03. Chava Poster.jpeg"
+                            alt="Chhaava">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/03. Baahubali2.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/02. Bahubali2 Poster.jpeg"
+                            alt="Baahubali 2">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/04. Tanhaji.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/10. Tanaji Poster.jpeg"
+                            alt="Tanhaji">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/05. Pushpa2.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/04. Pushpa2 Poster.jpeg"
+                            alt="Pushpa 2">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/06. KapilShow.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/12. KapilSharama.webp"
+                            alt="Kapil Sharma">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/07. Genius.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/11. Geniuse Poster"
+                            alt="Geniuse">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/08. SuryaTheSolder.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Special/02. Surya .jpg"
+                            alt="SuryaTheSolder">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/09. OMG-2.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/17. OMG2 "
+                            alt="OMG2">
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 MY LIST
+            ================================== -->
+
+            <section class="myList" id="my-list">
+
+                <h2 class="section-title">My List</h2>
+
+                <div class="movieList">
+
+                    <a href="/Client/Pages/MovieSides/10. KGF-2.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/05. KGF Poster.jpg"
+                            alt="KGF">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/11. BhagmilkaBhag.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/06. BhagmilkaBhag poster.jpeg"
+                            alt="Bhaag Milkha Bhaag">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/12. Sultan.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/07. Sultan Poster.jpeg"
+                            alt="Sultan">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/13. Tholiprema.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/08. Tholi Prema.jpg"
+                            alt="Tholi Prema">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/14. Mahrshi.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/13. MahrshiMovie Poster"
+                            alt="Maharshi">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/15. Titanic.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Special/01. Titanic"
+                            alt="Titanic">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/16. Bramhastra.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/09. Bramhastra Poster.jpeg"
+                            alt="Brahmastra">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/17. ShreeNiwasKalyanam.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/14.Shreenivas"
+                            alt="Shreenivas">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/18. Singham.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster/15. Singham"
+                            alt="Singham">
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 MOVIES
+            ================================== -->
+
+            <section class="trendingNow" id="movies">
+
+                <h2 class="section-title">Movies</h2>
+
+                <div class="movieList">
+
+                    <a href="/Client/Pages/MovieSides/19. MoneyHeinst.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/01. Money Heist.jpeg"
+                            alt="Money Heist">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/20. KingKong.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/04. king king king.jpg"
+                            alt="King Kong">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/21. DeoolBand.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Special/03. DeoolBand2.jpg"
+                            alt="DeoolBand2">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/22. Dangal.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/02. Dangal.jpeg"
+                            alt="Dangal">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/23. 3Idiots.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/05. 3 idiots.webp"
+                            alt="3 Idiots">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/24. Radhe.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/06. Radhe.webp"
+                            alt="Radhe">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/25. Housefull04.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/07. Housefull04.jpeg"
+                            alt="Housefull 4">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/26. LuckyBhaskar.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/08. LuckyBhaskar.jpeg"
+                            alt="Lucky Bhaskar">
+
+                    </a>
+
+
+                    <a href="/Client/Pages/MovieSides/27. Hacked.html"
+                        class="movie-card">
+
+                        <img
+                            src="/Client/Assets/Images/Home Poster-2/03. Hacked.avif"
+                            alt="Hacked">
+
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+
+            <!-- CONTACT -->
+            <div class="footer-contact">
+
+                <p>
+                    Questions? Call
+                    <a href="tel:0008009191743">000-800-919-1743</a>
+                </p>
+
+            </div>
+
+
+            <!-- FOOTER NAVIGATION -->
+            <nav class="footer-navigation" aria-label="Footer navigation">
+
+                <ul class="footer-links">
+
+                    <li><a href="#home">FAQ</a></li>
+
+                    <li><a href="#">Help Centre</a></li>
+
+                    <li><a href="#">Account</a></li>
+
+                    <li><a href="#">Media Centre</a></li>
+
+                    <li><a href="#">Investor Relations</a></li>
+
+                    <li><a href="#">Jobs</a></li>
+
+                    <li><a href="#">Ways to Watch</a></li>
+
+                    <li><a href="#">Terms of Use</a></li>
+
+                    <li><a href="#">Privacy</a></li>
+
+                    <li><a href="#">Cookie Preferences</a></li>
+
+                    <li><a href="#">Corporate Information</a></li>
+
+                    <li><a href="#">Contact Us</a></li>
+
+                    <li><a href="#">Speed Test</a></li>
+
+                    <li><a href="#">Legal Notices</a></li>
+
+                    <li><a href="#">Only on Netflix</a></li>
+
+                </ul>
+
+            </nav>
+
+
+
+            <!-- FOOTER LANGUAGE -->
+            <div class="footer-language">
+
+                <img
+                    src="/Client/Assets/Icons/Icons/Lanuage Icon.png"
+                    alt="">
+
+                <select name="footer-language" id="footer-language-select">
+
+                    <option value="en">English</option>
+
+                    <option value="hi">हिन्दी</option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- COUNTRY -->
+            <div class="footer-country">
+
+                <p>Netflix India</p>
+
+            </div>
+
+
+
+            <!-- RECAPTCHA INFORMATION -->
+            <div class="footer-recaptcha">
+
+                <p>
+                    This page is protected by Google reCAPTCHA
+                    to ensure you're not a bot.
+                </p>
+
+                <p>
+                    <a href="#">Learn more.</a>
+                </p>
+
+            </div>
+
+
+
+            <!-- COPYRIGHT -->
+            <div class="footer-copyright">
+
+                <p>© 1997–2026 Netflix, Inc.</p>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

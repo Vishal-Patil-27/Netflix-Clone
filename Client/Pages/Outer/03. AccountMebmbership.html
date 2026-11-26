@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#141414">
+
+    <title>Checkout - Netflix</title>
+
+    <link rel="icon" type="image/png"
+        href="/Client/Assets/Icons/Logo/02. N Icon.png">
+
+    <link rel="stylesheet"
+        href="/Client/Assets/CSS/Outer/03. AccountMebmbership.css">
+
+    <script src="/Client/Assets/JS/Outer/03. AccountMebmbership.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="/Client/Pages/Outer/03. AccountMebmbership.html" class="logo-link" aria-label="Netflix home">
+            <img
+                src="/Client/Assets/Icons/Logo/01. Icon .png"
+                alt="Netflix"
+                class="logo">
+        </a>
+
+        <a href="/Client/Pages/Outer/01. Sign_in.html" class="sign-out">Exit</a>
+    </header>
+
+    <main class="checkout-container">
+
+        <section class="checkout-heading">
+            <p class="step-text">STEP 2 OF 3</p>
+            <h1>Set up your payment</h1>
+            <p class="subtitle">
+                Choose your payment method to complete your membership.
+            </p>
+        </section>
+
+        <div class="checkout-layout">
+
+            <!-- LEFT: PAYMENT FORM -->
+            <section class="payment-section">
+
+                <div class="secure-message">
+                    <span class="lock-icon">🔒</span>
+                    <div>
+                        <strong>Secure checkout</strong>
+                        <p>This is a payment interface demo.</p>
+                    </div>
+                </div>
+
+                <h2>Choose how to pay</h2>
+
+                <div class="payment-methods">
+
+                    <label class="payment-option selected">
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="upi"
+                            checked>
+
+                        <span class="payment-option-content">
+                            <span class="method-name">UPI</span>
+                            <span class="method-description">
+                                Google Pay, PhonePe, Paytm
+                            </span>
+                        </span>
+
+                        <span class="method-symbol">UPI</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="card">
+
+                        <span class="payment-option-content">
+                            <span class="method-name">Credit or Debit Card</span>
+                            <span class="method-description">
+                                Visa, Mastercard, RuPay
+                            </span>
+                        </span>
+
+                        <span class="method-symbol">CARD</span>
+                    </label>
+
+                </div>
+
+                <!-- UPI FORM -->
+                <div class="payment-form active" id="upiForm">
+
+                    <label for="upiId">UPI ID</label>
+
+                    <input
+                        type="text"
+                        id="upiId"
+                        placeholder="example@upi"
+                        autocomplete="off">
+
+                    <p class="input-hint">
+                        Demo only. No UPI transaction will be initiated.
+                    </p>
+
+                </div>
+
+                <!-- CARD FORM -->
+                <div class="payment-form" id="cardForm">
+
+                    <label for="cardName">Name on card</label>
+                    <input
+                        type="text"
+                        id="cardName"
+                        placeholder="Name as shown on card"
+                        autocomplete="cc-name">
+
+                    <label for="cardNumber">Card number</label>
+                    <input
+                        type="text"
+                        id="cardNumber"
+                        placeholder="1234 5678 9012 3456"
+                        inputmode="numeric"
+                        maxlength="19"
+                        autocomplete="cc-number">
+
+                    <div class="card-details">
+
+                        <div>
+                            <label for="expiry">Expiry date</label>
+                            <input
+                                type="text"
+                                id="expiry"
+                                placeholder="MM/YY"
+                                maxlength="5"
+                                autocomplete="cc-exp">
+                        </div>
+
+                        <div>
+                            <label for="cvv">CVV</label>
+                            <input
+                                type="password"
+                                id="cvv"
+                                placeholder="CVV"
+                                inputmode="numeric"
+                                maxlength="4"
+                                autocomplete="cc-csc">
+                        </div>
+
+                    </div>
+
+                    <p class="input-hint">
+                        Do not enter real card details. This is a UI demonstration.
+                    </p>
+
+                </div>
+
+                <div class="terms">
+                    <p>
+                        By selecting <strong>Start Membership</strong>, you agree
+                        to the membership terms. This demo does not create a
+                        real subscription or process a payment.
+                    </p>
+                </div>
+
+                <button type="button" class="pay-button" id="payButton">
+                    Start Membership
+                </button>
+
+                <p class="demo-notice">
+                    Demo checkout · No real payment will be taken.
+                </p>
+
+                <p class="error-message" id="errorMessage" role="alert"></p>
+
+            </section>
+
+            <!-- RIGHT: ORDER SUMMARY -->
+            <aside class="order-section">
+
+                <div class="order-card">
+
+                    <div class="order-header">
+                        <span>ORDER SUMMARY</span>
+                        <span class="edit-link">
+                            <a href="/Client/Pages/Outer/02. Membership.html">Edit</a>
+                        </span>
+                    </div>
+
+                    <div class="plan-details">
+                        <div>
+                            <p class="plan-label">YOUR PLAN</p>
+                            <h2 id="planName">Premium</h2>
+                            <p class="plan-description" id="planDescription">
+                                Best experience for everyone.
+                            </p>
+                        </div>
+
+                        <span class="plan-badge">Netflix</span>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="price-row">
+                        <span>Billing cycle</span>
+                        <strong id="billingCycle">Monthly</strong>
+                    </div>
+
+                    <div class="price-row">
+                        <span>Plan price</span>
+                        <strong id="planPrice">₹499</strong>
+                    </div>
+
+                    <div class="price-row">
+                        <span>Discount</span>
+                        <strong id="discountAmount">₹0</strong>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="total-row">
+                        <div>
+                            <strong>Total due today</strong>
+                            <p id="billingExplanation">Billed monthly</p>
+                        </div>
+
+                        <strong id="totalPrice">₹499</strong>
+                    </div>
+
+                    <div class="summary-footer">
+                        <span>🔒</span>
+                        <p>Your payment information is protected.</p>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            Questions? Contact us.
+        </p>
+
+        <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Help Centre</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy</a>
+        </div>
+
+        <p class="footer-copy">
+            This is an independent Netflix-inspired portfolio project.
+            It is not affiliated with Netflix.
+        </p>
+    </footer>
+
+</body>
+</html>

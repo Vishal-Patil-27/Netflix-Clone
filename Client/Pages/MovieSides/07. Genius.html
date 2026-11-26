@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Genius | Netflix</title>
+
+    <link rel="icon" href="/Client/Assets/Icons/Logo/02. N Icon.png">
+
+    <style>
+        /* =========================
+           GLOBAL RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080808;
+            color: #ffffff;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .header {
+            width: 100%;
+            height: 75px;
+            padding: 0 6%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 100;
+
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.95),
+                rgba(0, 0, 0, 0.55),
+                transparent
+            );
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 105px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+
+            padding: 10px 18px;
+
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #e50914;
+            border-color: #e50914;
+            transform: translateY(-2px);
+        }
+
+        /* =========================
+           MAIN MOVIE CONTAINER
+        ========================= */
+
+        .movie-container {
+            width: 100%;
+            min-height: 100vh;
+
+            padding: 115px 6% 45px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    #242424 0%,
+                    #141414 48%,
+                    #080808 100%
+                );
+        }
+
+        /* =========================
+           MOVIE INFORMATION
+        ========================= */
+
+        .movie-info {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto 25px;
+        }
+
+        .movie-tag {
+            display: inline-block;
+
+            margin-bottom: 12px;
+
+            color: #e50914;
+
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 3px;
+        }
+
+        .movie-title {
+            margin-bottom: 12px;
+
+            font-size: clamp(32px, 5vw, 55px);
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .movie-description {
+            max-width: 650px;
+
+            color: #b3b3b3;
+
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* =========================
+           VIDEO PLAYER
+        ========================= */
+
+        .movie-video {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+
+            position: relative;
+            overflow: hidden;
+
+            background: #000000;
+
+            border: 1px solid #292929;
+            border-radius: 10px;
+
+            box-shadow:
+                0 20px 70px rgba(0, 0, 0, 0.75),
+                0 0 30px rgba(229, 9, 20, 0.08);
+        }
+
+        .movie-video video {
+            display: block;
+
+            width: 100%;
+            height: auto;
+
+            aspect-ratio: 16 / 9;
+
+            object-fit: contain;
+            background: #000000;
+        }
+
+        /* =========================
+           VIDEO ERROR MESSAGE
+        ========================= */
+
+        .video-error {
+            display: none;
+
+            padding: 20px;
+            text-align: center;
+
+            color: #ff5555;
+            font-size: 14px;
+        }
+
+        .video-error.active {
+            display: block;
+        }
+
+        /* =========================
+           MOVIE FOOTER
+        ========================= */
+
+        .movie-footer {
+            width: 100%;
+            max-width: 1400px;
+
+            margin: 25px auto 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+
+            gap: 15px;
+        }
+
+        .movie-quality {
+            display: flex;
+            align-items: center;
+
+            color: #999999;
+            font-size: 13px;
+        }
+
+        .quality-badge {
+            margin-right: 10px;
+            padding: 4px 8px;
+
+            color: #ffffff;
+            border: 1px solid #666666;
+            border-radius: 3px;
+
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .copyright {
+            color: #666666;
+            font-size: 12px;
+        }
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            .header {
+                height: 65px;
+                padding: 0 5%;
+            }
+
+            .logo img {
+                width: 85px;
+            }
+
+            .movie-container {
+                padding: 100px 4% 35px;
+            }
+
+            .movie-title {
+                font-size: 34px;
+            }
+
+            .movie-description {
+                font-size: 13px;
+            }
+
+            .movie-video {
+                border-radius: 7px;
+            }
+
+            .movie-footer {
+                margin-top: 18px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .header {
+                height: 60px;
+            }
+
+            .logo img {
+                width: 75px;
+            }
+
+            .movie-container {
+                padding-left: 3%;
+                padding-right: 3%;
+            }
+
+            .movie-title {
+                font-size: 28px;
+            }
+
+            .back-btn {
+                padding: 8px 12px;
+                font-size: 12px;
+            }
+
+            .movie-footer {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .copyright {
+                font-size: 11px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <img
+                src="/Client/Assets/Icons/Logo/01. Icon .png"
+                alt="Netflix Logo"
+            >
+        </div>
+
+        <a
+            href="/Client/Pages/Inside/0. HomePreniumPage.html"
+            class="back-btn"
+        >
+            <span>←</span>
+            <span>Go Back</span>
+        </a>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN MOVIE SECTION
+    ========================== -->
+
+    <main class="movie-container">
+
+        <!-- Movie Details -->
+
+        <section class="movie-info">
+
+
+            <h1 class="movie-title">
+                Genius
+            </h1>
+
+            <p class="movie-description">
+                Experience the legendary epic of Genius.
+                Watch the trailer in a cinematic viewing experience
+                with high-quality video playback.
+            </p>
+
+        </section>
+
+
+        <!-- Video Player -->
+
+        <section class="movie-video">
+
+            <video
+                id="moviePlayer"
+                controls
+                autoplay
+                playsinline
+                preload="metadata"
+            >
+
+                <source
+                    src="/Client/Assets/Uploads/01. Movie - Trailers/12. Genuis.mp4"
+                    type="video/mp4"
+                >
+
+                Your browser does not support HTML5 video.
+
+            </video>
+
+            <div class="video-error" id="videoError">
+                Unable to load the video. Please check the video file path.
+            </div>
+
+        </section>
+
+
+        <!-- Movie Footer -->
+
+        <footer class="movie-footer">
+
+            <div class="movie-quality">
+
+                <span class="quality-badge">
+                    HD
+                </span>
+
+                Premium Movie Experience
+
+            </div>
+
+            <div class="copyright">
+                © 2026 Netflix Clone. All Rights Reserved.
+            </div>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+        const moviePlayer = document.getElementById("moviePlayer");
+
+        const videoError = document.getElementById("videoError");
+
+
+        // Video Loading Error
+
+        moviePlayer.addEventListener("error", function () {
+
+            videoError.classList.add("active");
+
+        });
+
+
+        // Hide Error When Video Loads
+
+        moviePlayer.addEventListener("loadeddata", function () {
+
+            videoError.classList.remove("active");
+
+        });
+
+    </script>
+
+</body>
+</html>

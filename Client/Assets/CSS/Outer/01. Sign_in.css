@@ -1,0 +1,862 @@
+/* =========================================
+   NETFLIX-INSPIRED SIGN IN PAGE
+   COMPLETE RESPONSIVE CSS
+========================================= */
+
+
+/* =========================================
+   1. GLOBAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --netflix-red: #e50914;
+    --netflix-red-hover: #c11119;
+
+    --background: #080808;
+    --card-background: #141414;
+    --input-background: #202020;
+
+    --text-white: #ffffff;
+    --text-gray: #b3b3b3;
+
+    --border-color: #383838;
+
+    --error: #ff7777;
+    --success: #46d369;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background: var(--background);
+    color: var(--text-white);
+
+    font-family: "Poppins", sans-serif;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.site-header {
+    width: 100%;
+    min-height: 82px;
+
+    display: flex;
+    align-items: center;
+
+    background: #000000;
+
+    border-bottom: 1px solid #242424;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo img {
+    display: block;
+
+    width: 150px;
+    max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+.demo-label {
+    color: #999999;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   3. MAIN SECTION
+========================================= */
+
+.main-content {
+    flex: 1;
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 64px 20px;
+}
+
+
+/* =========================================
+   4. SIGN IN CARD
+========================================= */
+
+.signin-card {
+    width: 100%;
+    max-width: 460px;
+
+    padding: 42px;
+
+    background: var(--card-background);
+
+    border: 1px solid #292929;
+    border-radius: 12px;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================
+   5. HEADING
+========================================= */
+
+.heading-text {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    margin-bottom: 9px;
+
+    color: var(--netflix-red);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+}
+
+.heading-text h1 {
+    margin-bottom: 10px;
+
+    color: var(--text-white);
+
+    font-size: 32px;
+    font-weight: 600;
+
+    line-height: 1.3;
+}
+
+.heading-text > p:last-child {
+    color: var(--text-gray);
+
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   6. FORM
+========================================= */
+
+.signin-form {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 17px;
+}
+
+.input-group {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+.input-group label {
+    color: #e5e5e5;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   7. INPUT FIELDS
+========================================= */
+
+.input-group input {
+    width: 100%;
+    min-height: 55px;
+
+    padding: 0 15px;
+
+    background: var(--input-background);
+
+    border: 1px solid #555555;
+    border-radius: 6px;
+
+    outline: none;
+
+    color: var(--text-white);
+
+    font-size: 14px;
+
+    transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: #999999;
+    font-size: 12px;
+}
+
+.input-group input:hover {
+    border-color: #888888;
+}
+
+.input-group input:focus {
+    background: #252525;
+
+    border-color: var(--netflix-red);
+
+    box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.16);
+}
+
+.input-group input[aria-invalid="true"] {
+    border-color: var(--error);
+}
+
+
+/* Input Hint */
+
+.input-hint {
+    color: #858585;
+
+    font-size: 11px;
+
+    line-height: 1.65;
+}
+
+.input-hint strong {
+    color: #dddddd;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   8. VALIDATION MESSAGES
+========================================= */
+
+.form-message {
+    min-height: 0;
+
+    font-size: 12px;
+
+    line-height: 1.65;
+
+    overflow-wrap: anywhere;
+}
+
+.form-message:empty {
+    display: none;
+}
+
+.form-message.error {
+    color: var(--error);
+}
+
+.form-message.success {
+    color: var(--success);
+}
+
+.form-message.info {
+    color: #bdbdbd;
+}
+
+
+/* =========================================
+   9. CONTINUE BUTTON
+========================================= */
+
+.continue-btn {
+    position: relative;
+
+    width: 100%;
+    min-height: 52px;
+
+    padding: 12px 18px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 6px;
+
+    background: var(--netflix-red);
+
+    color: var(--text-white);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.continue-btn:hover:not(:disabled) {
+    background: var(--netflix-red-hover);
+}
+
+.continue-btn:active:not(:disabled) {
+    transform: scale(0.985);
+}
+
+.continue-btn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.continue-btn:focus-visible,
+.secondary-btn:focus-visible,
+.text-btn:focus-visible,
+.help-dropdown summary:focus-visible,
+.footer-links a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+
+/* Loading Animation */
+
+.continue-btn.is-loading::after {
+    content: "";
+
+    width: 15px;
+    height: 15px;
+
+    margin-left: 10px;
+
+    border: 2px solid rgba(255, 255, 255, 0.4);
+
+    border-top-color: white;
+
+    border-radius: 50%;
+
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   10. SECONDARY BUTTON
+========================================= */
+
+.secondary-btn {
+    width: 100%;
+    min-height: 45px;
+
+    padding: 10px 15px;
+
+    border: 1px solid #555555;
+    border-radius: 6px;
+
+    background: transparent;
+
+    color: #eeeeee;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.secondary-btn:hover {
+    background: #242424;
+    border-color: #888888;
+}
+
+
+/* Text Button */
+
+.text-btn {
+    align-self: center;
+
+    border: none;
+    background: transparent;
+
+    color: #bdbdbd;
+
+    font-size: 12px;
+
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    cursor: pointer;
+}
+
+.text-btn:hover {
+    color: white;
+}
+
+
+/* =========================================
+   11. GET HELP DROPDOWN
+========================================= */
+
+.help-section {
+    display: flex;
+    align-items: center;
+
+    margin-top: 20px;
+}
+
+.help-dropdown {
+    position: relative;
+}
+
+.help-dropdown summary {
+    color: white;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    list-style: none;
+}
+
+.help-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.help-dropdown summary::after {
+    content: "⌄";
+
+    margin-left: 8px;
+
+    font-size: 16px;
+}
+
+.help-dropdown[open] summary::after {
+    content: "⌃";
+}
+
+.help-dropdown summary:hover {
+    color: var(--netflix-red);
+}
+
+
+/* Dropdown Menu */
+
+.help-menu {
+    position: absolute;
+
+    top: 30px;
+    left: 0;
+
+    z-index: 5;
+
+    width: 245px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 8px;
+
+    background: #252525;
+
+    border: 1px solid #444444;
+    border-radius: 6px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.help-menu a {
+    display: block;
+
+    padding: 12px 10px;
+
+    color: #dddddd;
+
+    font-size: 12px;
+
+    text-decoration: none;
+
+    border-radius: 4px;
+
+    transition: all 0.2s ease;
+}
+
+.help-menu a:hover {
+    background-color: #383838;
+
+    color: #ffffff;
+
+    padding-left: 15px;
+}
+
+
+/* =========================================
+   12. SECURITY INFORMATION
+========================================= */
+
+.security-info {
+    margin-top: 22px;
+
+    padding-top: 17px;
+
+    border-top: 1px solid #303030;
+}
+
+.security-info p {
+    color: #929292;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+.site-footer {
+    width: 100%;
+
+    padding: 40px 20px 26px;
+
+    border-top: 1px solid #242424;
+
+    background: #111111;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+
+/* Footer Question */
+
+.footer-question {
+    margin-bottom: 25px;
+
+    color: var(--text-gray);
+
+    font-size: 13px;
+}
+
+.footer-question a {
+    color: var(--text-gray);
+
+    text-decoration: none;
+}
+
+.footer-question a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+/* Footer Links */
+
+.footer-links {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 17px 25px;
+
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    width: fit-content;
+
+    color: var(--text-gray);
+
+    font-size: 11px;
+
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   14. LANGUAGE SELECTOR
+========================================= */
+
+.language-wrapper select {
+    min-width: 125px;
+    min-height: 39px;
+
+    padding: 0 12px;
+
+    border: 1px solid #555555;
+    border-radius: 5px;
+
+    outline: none;
+
+    background: #181818;
+
+    color: white;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.language-wrapper select:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+.language-wrapper option {
+    background: #181818;
+    color: white;
+}
+
+
+/* =========================================
+   15. FOOTER COPYRIGHT
+========================================= */
+
+.footer-copyright {
+    margin-top: 22px;
+
+    color: #777777;
+
+    font-size: 10px;
+}
+
+
+/* =========================================
+   16. ACCESSIBILITY
+========================================= */
+
+.visually-hidden {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+
+    border: 0;
+}
+
+
+/* =========================================
+   17. TABLET RESPONSIVENESS
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .header-container {
+        padding: 0 25px;
+    }
+
+    .logo img {
+        width: 135px;
+    }
+
+    .main-content {
+        padding: 50px 20px;
+    }
+
+    .signin-card {
+        max-width: 430px;
+        padding: 35px;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 20px;
+    }
+
+}
+
+
+/* =========================================
+   18. MOBILE RESPONSIVENESS
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    .site-header {
+        min-height: 70px;
+    }
+
+    .header-container {
+        padding: 0 20px;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+    .demo-label {
+        font-size: 9px;
+    }
+
+    .main-content {
+        align-items: flex-start;
+        padding: 32px 15px 42px;
+    }
+
+    .signin-card {
+        max-width: 100%;
+        padding: 28px 21px;
+        border-radius: 9px;
+    }
+
+    .heading-text {
+        margin-bottom: 25px;
+    }
+
+    .heading-text h1 {
+        font-size: 27px;
+    }
+
+    .heading-text > p:last-child {
+        font-size: 13px;
+    }
+
+    .input-group input {
+        min-height: 53px;
+    }
+
+    .continue-btn {
+        min-height: 50px;
+    }
+
+    .site-footer {
+        padding: 30px 20px 23px;
+    }
+
+    .footer-question {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 12px;
+    }
+
+    .footer-links a {
+        font-size: 10px;
+    }
+
+}
+
+
+/* =========================================
+   19. SMALL MOBILE DEVICES
+========================================= */
+
+@media screen and (max-width: 360px) {
+
+    .signin-card {
+        padding: 24px 16px;
+    }
+
+    .heading-text h1 {
+        font-size: 24px;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================
+   20. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}

@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Sensitive cookie files
+cookies.txt
+**/cookies.txt
+
+# macOS files
+.DS_Store
+**/.DS_Store
+
+# Log files
+*.log

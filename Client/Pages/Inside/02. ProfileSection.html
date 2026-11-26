@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose and manage your streaming profiles.">
+
+    <title>Netflix Profile</title>
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="/Client/Assets/Icons/Logo/02. N Icon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="/Client/Assets/CSS/Inside/02. ProfileSection.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- JavaScript -->
+    <script
+        src="/Client/Assets/JS/Inside/02 ProfileSection.js"
+        defer>
+    </script>
+</head>
+
+<body>
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="header">
+
+        <a href="02. ProfileSection.html"
+            class="logo"
+            aria-label="Netflix profile home">
+
+            <img
+                src="/Client/Assets/Icons/Logo/01. Icon .png"
+                alt="Netflix">
+
+        </a>
+
+        <button
+            type="button"
+            class="sign-out-btn"
+            id="signOutBtn">
+
+            Sign Out
+
+        </button>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN PROFILE SECTION
+    ====================================== -->
+
+    <main class="profile-container">
+
+        <section class="profile-content"
+            aria-labelledby="pageTitle">
+
+
+            <!-- HEADING -->
+            <div class="heading">
+
+                <p class="eyebrow">
+                    STREAMING EXPERIENCE
+                </p>
+
+                <h1 id="pageTitle">
+                    Who's watching?
+                </h1>
+
+                <p id="pageSubtitle">
+                    Choose your profile to continue.
+                </p>
+
+            </div>
+
+
+            <!-- DYNAMIC PROFILES -->
+            <div
+                class="profiles-grid"
+                id="profilesGrid"
+                aria-live="polite">
+            </div>
+
+
+            <!-- BOTTOM ACTIONS -->
+            <div class="bottom-actions">
+
+                <button
+                    type="button"
+                    class="manage-btn"
+                    id="manageButton">
+
+                    <span aria-hidden="true">✎</span>
+                    Manage Profiles
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="manage-btn hidden"
+                    id="doneButton">
+
+                    Done
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================
+         PROFILE MODAL
+    ====================================== -->
+
+    <div
+        class="modal-overlay hidden"
+        id="profileModal"
+        aria-hidden="true">
+
+
+        <section
+            class="profile-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+            aria-describedby="modalDescription">
+
+
+            <!-- CLOSE BUTTON -->
+            <button
+                type="button"
+                class="modal-close"
+                id="closeModal"
+                aria-label="Close dialog">
+
+                ×
+
+            </button>
+
+
+            <!-- MODAL HEADING -->
+            <div class="modal-heading">
+
+                <p class="eyebrow">
+                    YOUR PERSONAL SPACE
+                </p>
+
+                <h2 id="modalTitle">
+                    Add Profile
+                </h2>
+
+                <p id="modalDescription">
+                    Create a profile for your streaming experience.
+                </p>
+
+            </div>
+
+
+
+            <!-- PROFILE PHOTO -->
+            <div class="photo-section">
+
+                <div
+                    class="avatar-preview"
+                    id="avatarPreview">
+
+                    <img
+                        id="previewImage"
+                        src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=300"
+                        alt="Profile preview">
+
+                </div>
+
+
+                <div class="photo-actions">
+
+                    <label
+                        for="profileImageInput"
+                        class="upload-btn">
+
+                        <span aria-hidden="true">↑</span>
+                        Upload Photo
+
+                    </label>
+
+
+                    <button
+                        type="button"
+                        id="removePhoto"
+                        class="remove-photo-btn">
+
+                        Remove
+
+                    </button>
+
+
+                    <input
+                        type="file"
+                        id="profileImageInput"
+                        accept="image/png,image/jpeg,image/webp"
+                        hidden>
+
+                </div>
+
+
+                <p class="photo-hint">
+                    JPG, PNG or WEBP · Maximum 5 MB
+                </p>
+
+            </div>
+
+
+
+            <!-- PROFILE NAME -->
+            <div class="form-group">
+
+                <label for="profileName">
+                    Profile Name
+                </label>
+
+                <input
+                    type="text"
+                    id="profileName"
+                    placeholder="Enter your name"
+                    maxlength="20"
+                    autocomplete="off"
+                    required>
+
+            </div>
+
+
+
+            <!-- ERROR MESSAGE -->
+            <p
+                class="modal-error"
+                id="modalError"
+                role="status"
+                aria-live="polite">
+            </p>
+
+
+
+            <!-- MODAL BUTTONS -->
+            <div class="modal-buttons">
+
+                <button
+                    type="button"
+                    id="saveProfile"
+                    class="save-btn">
+
+                    Save Profile
+
+                </button>
+
+
+                <button
+                    type="button"
+                    id="cancelModal"
+                    class="cancel-btn">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+
+
+            <!-- DELETE PROFILE -->
+            <button
+                type="button"
+                id="deleteProfile"
+                class="delete-profile-btn hidden">
+
+                Delete Profile
+
+            </button>
+
+
+        </section>
+
+    </div>
+
+
+</body>
+
+</html>

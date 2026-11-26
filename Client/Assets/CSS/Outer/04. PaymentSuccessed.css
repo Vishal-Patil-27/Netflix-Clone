@@ -1,0 +1,666 @@
+
+/* =========================================
+   NETFLIX PAYMENT SUCCESS PAGE
+   RESPONSIVE CSS
+========================================= */
+
+
+/* =========================================
+   1. ROOT VARIABLES & RESET
+========================================= */
+
+:root {
+    --red: #e50914;
+    --red-hover: #f6121d;
+
+    --black: #080808;
+    --surface: #141414;
+    --surface-light: #1e1e1e;
+
+    --border: #333333;
+
+    --white: #ffffff;
+    --secondary: #b3b3b3;
+    --muted: #777777;
+
+    --success: #46d369;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: var(--black);
+    color: var(--white);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.header {
+    min-height: 85px;
+
+    padding: 0 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #000000;
+
+    border-bottom: 1px solid #222222;
+}
+
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo {
+    width: 145px;
+    height: auto;
+    object-fit: contain;
+}
+
+.secure-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+.lock-icon {
+    font-size: 15px;
+}
+
+
+/* =========================================
+   3. MAIN CONTAINER
+========================================= */
+
+.success-container {
+    flex: 1;
+
+    width: 90%;
+    max-width: 650px;
+
+    margin: 65px auto;
+}
+
+.success-card {
+    padding: 45px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #191919,
+        #111111
+    );
+
+    border: 1px solid #333333;
+    border-radius: 12px;
+
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================
+   4. SUCCESS ICON
+========================================= */
+
+.success-icon-wrapper {
+    display: flex;
+    justify-content: center;
+
+    margin-bottom: 27px;
+}
+
+.success-circle {
+    width: 85px;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid var(--success);
+    border-radius: 50%;
+
+    color: var(--success);
+
+    background: rgba(70, 211, 105, 0.08);
+
+    animation: popIn 0.5s ease forwards;
+}
+
+.success-check {
+    width: 49px;
+    height: 49px;
+
+    stroke-dasharray: 50;
+    stroke-dashoffset: 50;
+
+    animation: drawCheck 0.6s ease 0.4s forwards;
+}
+
+
+/* Success animations */
+
+@keyframes popIn {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    70% {
+        transform: scale(1.12);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes drawCheck {
+
+    to {
+        stroke-dashoffset: 0;
+    }
+
+}
+
+
+/* =========================================
+   5. SUCCESS HEADING
+========================================= */
+
+.success-heading {
+    margin-bottom: 32px;
+}
+
+.success-label {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: var(--success);
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.success-heading h1 {
+    font-size: clamp(30px, 5vw, 40px);
+
+    font-weight: 800;
+    letter-spacing: -1px;
+
+    margin-bottom: 13px;
+}
+
+.success-heading p {
+    max-width: 410px;
+
+    margin: auto;
+
+    color: var(--secondary);
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   6. CONFIRMATION BOX
+========================================= */
+
+.confirmation-box {
+    padding: 23px;
+
+    text-align: left;
+
+    background: #202020;
+
+    border: 1px solid #393939;
+    border-radius: 8px;
+}
+
+.confirmation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.small-label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.4px;
+}
+
+.confirmation-header h2 {
+    font-size: 21px;
+    color: var(--white);
+}
+
+
+/* Status badge */
+
+.status-badge {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 7px 10px;
+
+    color: var(--success);
+
+    background: rgba(70, 211, 105, 0.1);
+
+    border: 1px solid rgba(70, 211, 105, 0.25);
+
+    border-radius: 4px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    background: var(--success);
+
+    border-radius: 50%;
+}
+
+
+/* Divider */
+
+.details-divider {
+    height: 1px;
+
+    margin: 21px 0;
+
+    background: #3a3a3a;
+}
+
+
+/* Details rows */
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 16px 0;
+
+    font-size: 13px;
+}
+
+.detail-row span {
+    color: var(--secondary);
+}
+
+.detail-row strong {
+    color: var(--white);
+
+    font-size: 13px;
+
+    text-align: right;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Total amount */
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.total-row div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.total-row div strong {
+    font-size: 16px;
+}
+
+.total-row div span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.total-row > strong {
+    color: var(--red);
+    font-size: 23px;
+}
+
+
+/* =========================================
+   7. NEXT STEP
+========================================= */
+
+.next-step {
+    margin: 30px 0 22px;
+}
+
+.next-step h3 {
+    margin-bottom: 8px;
+
+    font-size: 17px;
+}
+
+.next-step p {
+    color: var(--secondary);
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   8. CONTINUE BUTTON
+========================================= */
+
+.continue-button {
+    width: 100%;
+    min-height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: var(--red);
+    color: var(--white);
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.continue-button:hover {
+    background: var(--red-hover);
+
+    transform: translateY(-2px);
+}
+
+.continue-button:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 4px;
+}
+
+.continue-button span {
+    font-size: 22px;
+}
+
+.demo-disclaimer {
+    margin-top: 18px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   9. ERROR MESSAGE
+========================================= */
+
+.error-heading {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.error-message {
+    color: var(--secondary);
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.back-membership {
+    width: 100%;
+    min-height: 52px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px 20px;
+
+    background: var(--red);
+    color: var(--white);
+
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: background 0.25s ease;
+}
+
+.back-membership:hover {
+    background: var(--red-hover);
+}
+
+
+/* =========================================
+   10. FOOTER
+========================================= */
+
+.footer {
+    padding: 35px 7%;
+
+    background: #050505;
+
+    border-top: 1px solid #222222;
+
+    color: var(--muted);
+}
+
+.footer > p:first-child {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 24px;
+
+    margin-bottom: 22px;
+}
+
+.footer-links a {
+    color: var(--secondary);
+
+    font-size: 12px;
+
+    text-decoration: underline;
+}
+
+.footer-links a:hover {
+    color: var(--white);
+}
+
+.footer-copy {
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   11. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .success-container {
+        margin: 40px auto;
+    }
+
+    .success-card {
+        padding: 30px 22px;
+    }
+
+}
+
+
+/* =========================================
+   12. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .header {
+        min-height: 70px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        width: 115px;
+    }
+
+    .success-container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .success-card {
+        padding: 27px 17px;
+    }
+
+    .success-circle {
+        width: 72px;
+        height: 72px;
+    }
+
+    .success-heading h1 {
+        font-size: 30px;
+    }
+
+    .success-heading p {
+        font-size: 13px;
+    }
+
+    .confirmation-box {
+        padding: 17px;
+    }
+
+    .confirmation-header h2 {
+        font-size: 18px;
+    }
+
+    .detail-row {
+        font-size: 12px;
+    }
+
+    .detail-row strong {
+        font-size: 12px;
+    }
+
+    .total-row > strong {
+        font-size: 20px;
+    }
+
+    .footer {
+        padding: 30px 5%;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
+
+
+/* =========================================
+   13. ACCESSIBILITY / REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}

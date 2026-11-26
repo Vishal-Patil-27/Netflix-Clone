@@ -1,0 +1,1195 @@
+/* =====================================================
+   1. ROOT VARIABLES
+===================================================== */
+
+:root {
+
+    --background: #080808;
+    --surface: #181818;
+    --red: #e50914;
+    --text: #ffffff;
+    --muted: #999999;
+    --border: #444444;
+
+}
+
+
+/* =====================================================
+   2. GLOBAL RESET
+===================================================== */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    color-scheme: dark;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 40%,
+            #202020 0%,
+            #111111 40%,
+            #080808 80%
+        );
+
+    color: var(--text);
+
+    font-family: 'Inter', Arial, sans-serif;
+
+}
+
+
+button,
+input {
+
+    font: inherit;
+
+}
+
+
+button,
+a {
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+
+a {
+
+    text-decoration: none;
+    color: inherit;
+
+}
+
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+.upload-btn:focus-within {
+
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+
+}
+
+
+.hidden {
+
+    display: none !important;
+
+}
+
+
+
+/* =====================================================
+   3. HEADER
+===================================================== */
+
+.header {
+
+    width: 100%;
+
+    min-height: 82px;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+
+.logo {
+
+    display: inline-flex;
+
+    align-items: center;
+
+}
+
+
+.logo img {
+
+    width: 150px;
+
+    height: 82px;
+
+    display: block;
+
+    object-fit: contain;
+
+}
+
+
+.sign-out-btn {
+
+    padding: 10px 20px;
+
+    border: 1px solid #555;
+
+    border-radius: 4px;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s,
+        color 0.25s;
+
+}
+
+
+.sign-out-btn:hover {
+
+    background: white;
+
+    color: #111;
+
+}
+
+
+
+/* =====================================================
+   4. MAIN PROFILE SECTION
+===================================================== */
+
+.profile-container {
+
+    min-height: calc(100vh - 140px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 55px 20px 75px;
+
+}
+
+
+.profile-content {
+
+    width: 100%;
+
+    max-width: 1150px;
+
+    text-align: center;
+
+}
+
+
+.heading {
+
+    margin-bottom: 58px;
+
+}
+
+
+.eyebrow {
+
+    color: var(--red);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.heading h1 {
+
+    font-size: clamp(36px, 5vw, 55px);
+
+    font-weight: 700;
+
+    letter-spacing: -2px;
+
+}
+
+
+.heading p:last-child {
+
+    color: var(--muted);
+
+    margin-top: 14px;
+
+    font-size: 14px;
+
+}
+
+
+
+/* =====================================================
+   5. PROFILE GRID
+===================================================== */
+
+.profiles-grid {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+
+    gap: 36px;
+
+}
+
+
+.profile-card,
+.add-profile {
+
+    width: 155px;
+
+    position: relative;
+
+    text-align: center;
+
+}
+
+
+.profile-card {
+
+    cursor: pointer;
+
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    color: inherit;
+
+    font: inherit;
+
+}
+
+
+.profile-avatar {
+
+    width: 155px;
+
+    height: 155px;
+
+    overflow: hidden;
+
+    border-radius: 9px;
+
+    border: 2px solid transparent;
+
+    background: #252525;
+
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease;
+
+    position: relative;
+
+}
+
+
+.profile-avatar img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.35s ease;
+
+}
+
+
+.profile-card:hover .profile-avatar {
+
+    border-color: #fff;
+
+    transform: scale(1.04);
+
+}
+
+
+.profile-card:hover .profile-avatar img {
+
+    transform: scale(1.06);
+
+}
+
+
+.profile-name {
+
+    margin-top: 16px;
+
+    color: #aaa;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    overflow-wrap: anywhere;
+
+    transition: color 0.2s;
+
+}
+
+
+.profile-card:hover .profile-name {
+
+    color: #fff;
+
+}
+
+
+
+/* =====================================================
+   6. EDIT ICON
+===================================================== */
+
+.edit-icon {
+
+    position: absolute;
+
+    top: 12px;
+
+    right: 12px;
+
+    width: 32px;
+
+    height: 32px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: rgba(0, 0, 0, 0.8);
+
+    border: 1px solid #777;
+
+    border-radius: 50%;
+
+    color: #fff;
+
+    font-size: 15px;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.2s,
+        background 0.2s;
+
+}
+
+
+.manage-mode .edit-icon {
+
+    opacity: 1;
+
+}
+
+
+.manage-mode .profile-avatar {
+
+    border-color: #777;
+
+}
+
+
+.manage-mode .profile-card:hover .edit-icon {
+
+    background: var(--red);
+
+    border-color: var(--red);
+
+}
+
+
+
+/* =====================================================
+   7. ADD PROFILE
+===================================================== */
+
+.add-profile {
+
+    cursor: pointer;
+
+    background: transparent;
+
+    border: 0;
+
+    color: inherit;
+
+}
+
+
+.add-avatar {
+
+    width: 155px;
+
+    height: 155px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: #1c1c1c;
+
+    border: 2px dashed #555;
+
+    border-radius: 9px;
+
+    color: #aaa;
+
+    font-size: 65px;
+
+    font-weight: 300;
+
+    transition:
+        background 0.25s,
+        border-color 0.25s,
+        color 0.25s,
+        transform 0.25s;
+
+}
+
+
+.add-profile:hover .add-avatar {
+
+    background: #fff;
+
+    border-color: #fff;
+
+    color: #111;
+
+    transform: scale(1.04);
+
+}
+
+
+.add-profile p {
+
+    margin-top: 16px;
+
+    color: #aaa;
+
+    font-size: 14px;
+
+}
+
+
+
+/* =====================================================
+   8. BOTTOM BUTTONS
+===================================================== */
+
+.bottom-actions {
+
+    margin-top: 65px;
+
+}
+
+
+.manage-btn {
+
+    min-width: 195px;
+
+    padding: 13px 22px;
+
+    border: 1px solid #666;
+
+    background: transparent;
+
+    color: #aaa;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.25s,
+        color 0.25s;
+
+}
+
+
+.manage-btn:hover {
+
+    border-color: #fff;
+
+    color: #fff;
+
+}
+
+
+.manage-btn span {
+
+    margin-right: 7px;
+
+}
+
+
+
+/* =====================================================
+   9. MODAL OVERLAY
+===================================================== */
+
+.modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.86);
+
+    backdrop-filter: blur(8px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+}
+
+
+
+/* =====================================================
+   10. PROFILE MODAL
+===================================================== */
+
+.profile-modal {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 450px;
+
+    max-height: 92vh;
+
+    overflow-y: auto;
+
+    padding: 36px;
+
+    border: 1px solid #333;
+
+    border-radius: 10px;
+
+    background: #191919;
+
+    box-shadow: 0 25px 90px rgba(0, 0, 0, 0.65);
+
+    animation: modalIn 0.25s ease;
+
+}
+
+
+
+/* MODAL ANIMATION */
+
+@keyframes modalIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px) scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+
+/* MODAL CLOSE BUTTON */
+
+.modal-close {
+
+    position: absolute;
+
+    top: 13px;
+
+    right: 17px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #aaa;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+}
+
+
+.modal-close:hover {
+
+    color: white;
+
+}
+
+
+
+/* MODAL HEADING */
+
+.modal-heading h2 {
+
+    font-size: 26px;
+
+    margin-bottom: 9px;
+
+}
+
+
+.modal-heading > p:last-child {
+
+    color: #999;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+
+/* =====================================================
+   11. PHOTO UPLOAD
+===================================================== */
+
+.photo-section {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    margin: 28px 0;
+
+}
+
+
+.avatar-preview {
+
+    width: 115px;
+
+    height: 115px;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    border: 3px solid #444;
+
+    background: #292929;
+
+    margin-bottom: 17px;
+
+}
+
+
+.avatar-preview img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.photo-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+
+/* UPLOAD BUTTON */
+
+.upload-btn {
+
+    display: inline-block;
+
+    padding: 10px 16px;
+
+    border-radius: 4px;
+
+    background: #fff;
+
+    color: #111;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+
+}
+
+
+.upload-btn:hover {
+
+    background: #ddd;
+
+}
+
+
+.upload-btn span {
+
+    margin-right: 5px;
+
+    font-size: 15px;
+
+}
+
+
+
+/* REMOVE PHOTO BUTTON */
+
+.remove-photo-btn {
+
+    padding: 9px 12px;
+
+    background: transparent;
+
+    border: 1px solid #555;
+
+    border-radius: 4px;
+
+    color: #bbb;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+}
+
+
+.remove-photo-btn:hover {
+
+    border-color: #fff;
+
+    color: #fff;
+
+}
+
+
+
+/* PHOTO HINT */
+
+.photo-hint {
+
+    color: #777;
+
+    font-size: 10px;
+
+    margin-top: 12px;
+
+}
+
+
+
+/* =====================================================
+   12. PROFILE FORM
+===================================================== */
+
+.form-group {
+
+    margin-top: 22px;
+
+}
+
+
+.form-group label {
+
+    display: block;
+
+    color: #ddd;
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.form-group input {
+
+    width: 100%;
+
+    height: 47px;
+
+    padding: 0 13px;
+
+    border: 1px solid #494949;
+
+    border-radius: 4px;
+
+    outline: none;
+
+    background: #101010;
+
+    color: #fff;
+
+    font-size: 13px;
+
+}
+
+
+.form-group input:focus {
+
+    border-color: #fff;
+
+}
+
+
+.form-group input::placeholder {
+
+    color: #666;
+
+}
+
+
+
+/* =====================================================
+   13. ERROR MESSAGE
+===================================================== */
+
+.modal-error {
+
+    min-height: 18px;
+
+    color: #ff7777;
+
+    font-size: 11px;
+
+    margin-top: 9px;
+
+}
+
+
+
+/* =====================================================
+   14. MODAL ACTION BUTTONS
+===================================================== */
+
+.modal-buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+
+.save-btn,
+.cancel-btn {
+
+    flex: 1;
+
+    min-height: 44px;
+
+    border-radius: 4px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s,
+        border-color 0.2s;
+
+}
+
+
+
+/* SAVE BUTTON */
+
+.save-btn {
+
+    background: var(--red);
+
+    border: 1px solid var(--red);
+
+    color: #fff;
+
+}
+
+
+.save-btn:hover {
+
+    background: #b20710;
+
+}
+
+
+.save-btn:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+
+/* CANCEL BUTTON */
+
+.cancel-btn {
+
+    background: transparent;
+
+    border: 1px solid #555;
+
+    color: #fff;
+
+}
+
+
+.cancel-btn:hover {
+
+    border-color: #fff;
+
+}
+
+
+
+/* =====================================================
+   15. DELETE PROFILE BUTTON
+===================================================== */
+
+.delete-profile-btn {
+
+    width: 100%;
+
+    min-height: 42px;
+
+    margin-top: 12px;
+
+    background: transparent;
+
+    border: 1px solid #963535;
+
+    border-radius: 4px;
+
+    color: #ff7777;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+}
+
+
+.delete-profile-btn:hover {
+
+    background: #963535;
+
+    color: white;
+
+}
+
+
+
+/* =====================================================
+   16. RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .header {
+
+        min-height: 70px;
+
+        padding: 0 4%;
+
+    }
+
+
+    .logo img {
+
+        width: 105px;
+
+        height: 65px;
+
+    }
+
+
+    .profile-container {
+
+        min-height: calc(100vh - 70px);
+
+        padding: 45px 15px;
+
+    }
+
+
+    .heading {
+
+        margin-bottom: 40px;
+
+    }
+
+
+    .profiles-grid {
+
+        gap: 28px 20px;
+
+    }
+
+
+    .profile-card,
+    .add-profile {
+
+        width: 120px;
+
+    }
+
+
+    .profile-avatar,
+    .add-avatar {
+
+        width: 120px;
+
+        height: 120px;
+
+    }
+
+
+    .profile-name,
+    .add-profile p {
+
+        font-size: 12px;
+
+    }
+
+
+    .profile-modal {
+
+        padding: 30px 22px;
+
+    }
+
+}
+
+
+
+/* =====================================================
+   17. VERY SMALL MOBILE
+===================================================== */
+
+@media (max-width: 360px) {
+
+    .profile-card,
+    .add-profile {
+
+        width: 105px;
+
+    }
+
+
+    .profile-avatar,
+    .add-avatar {
+
+        width: 105px;
+
+        height: 105px;
+
+    }
+
+
+    .profiles-grid {
+
+        gap: 24px 14px;
+
+    }
+
+}
+
+
+
+/* =====================================================
+   18. ACCESSIBILITY - REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}

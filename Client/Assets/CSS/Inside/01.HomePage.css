@@ -1,0 +1,1842 @@
+/* =====================================================
+   1. ROOT VARIABLES
+===================================================== */
+
+:root {
+
+    --color-background: #000;
+
+    --color-surface: #181818;
+
+    --color-surface-hover: #303030;
+
+    --color-text: #fff;
+
+    --color-text-muted: #b3b3b3;
+
+    --color-border: #777;
+
+    --color-brand: #e50914;
+
+    --color-brand-hover: #c11119;
+
+    --page-width: 1200px;
+
+    --card-gradient: linear-gradient(
+        145deg,
+        #192044,
+        #210f29
+    );
+
+}
+
+
+/* =====================================================
+   2. RESET AND GLOBAL STYLES
+===================================================== */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    background-color: var(--color-background);
+
+    color: var(--color-text);
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+}
+
+
+button,
+input,
+select {
+
+    font: inherit;
+
+}
+
+
+a {
+
+    color: inherit;
+
+}
+
+
+button,
+a,
+select {
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+
+.visually-hidden {
+
+    position: absolute;
+
+    width: 1px;
+
+    height: 1px;
+
+    padding: 0;
+
+    margin: -1px;
+
+    overflow: hidden;
+
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+
+    border: 0;
+
+}
+
+
+:focus-visible {
+
+    outline: 2px solid #fff;
+
+    outline-offset: 4px;
+
+}
+
+
+/* =====================================================
+   3. SITE HEADER
+===================================================== */
+
+.site-header {
+
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+
+    min-height: 80px;
+
+    background-color: #000;
+
+}
+
+
+.header-inner {
+
+    width: 100%;
+
+    max-width: var(--page-width);
+
+    min-height: 80px;
+
+    margin: 0 auto;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+/* Logo */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    width: 180px;
+
+    height: 100px;
+
+    text-decoration: none;
+
+}
+
+
+#logoN {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    object-position: left center;
+
+}
+
+
+/* Header Actions */
+
+.header-actions {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+/* =====================================================
+   4. LANGUAGE SELECTORS
+===================================================== */
+
+.language-control,
+.footer-language {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 8px;
+
+    height: 38px;
+
+    min-width: 125px;
+
+    padding: 0 10px;
+
+    border: 1px solid var(--color-border);
+
+    border-radius: 4px;
+
+    background-color: transparent;
+
+}
+
+
+.language-icon,
+.footer-language img {
+
+    width: 17px;
+
+    height: 17px;
+
+    flex: 0 0 auto;
+
+    object-fit: contain;
+
+}
+
+
+#header-language,
+#footer-language-select {
+
+    width: 100%;
+
+    min-width: 0;
+
+    border: 0;
+
+    outline: 0;
+
+    background-color: transparent;
+
+    color: #fff;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+}
+
+
+#header-language option,
+#footer-language-select option {
+
+    background-color: #222;
+
+    color: #fff;
+
+}
+
+
+/* =====================================================
+   5. SIGN-IN BUTTON
+===================================================== */
+
+.sign-in {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 8px 16px;
+
+    border-radius: 4px;
+
+    background-color: var(--color-brand);
+
+    color: #fff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: background-color 0.2s ease;
+
+}
+
+
+.sign-in:hover {
+
+    background-color: var(--color-brand-hover);
+
+}
+
+
+/* =====================================================
+   6. MAIN CONTENT
+===================================================== */
+
+#main-content {
+
+    width: 100%;
+
+}
+
+
+/* =====================================================
+   7. HERO BACKGROUND SECTION
+
+   Background image covers the complete wrapper,
+   including its top and bottom padding.
+===================================================== */
+
+.hero-background {
+
+    position: relative;
+
+    isolation: isolate;
+
+    width: 100%;
+
+    min-height: 645px;
+
+    padding: 150px 0 65px;
+
+    background-color: #000;
+
+    background-image:
+
+        linear-gradient(
+
+            to bottom,
+
+            rgba(0, 0, 0, 0.40) 0%,
+
+            rgba(0, 0, 0, 0.48) 45%,
+
+            rgba(0, 0, 0, 0.78) 78%,
+
+            #000 100%
+
+        ),
+
+        url("/Client/Assets/Icons/Background/Netflix Backgraound.jpg");
+
+
+    background-repeat: no-repeat;
+
+    background-position: center top;
+
+    background-size: cover;
+
+}
+
+
+/* Hero Content */
+
+.hero {
+
+    width: 100%;
+
+    max-width: var(--page-width);
+
+    min-height: 430px;
+
+    margin: 0 auto;
+
+    padding: 55px 20px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+}
+
+
+.hero-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 18px;
+
+    width: 100%;
+
+    max-width: 850px;
+
+}
+
+
+/* Main Heading */
+
+.hero h1 {
+
+    max-width: 800px;
+
+    color: #fff;
+
+    font-size: clamp(32px, 5vw, 58px);
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+}
+
+
+/* Price */
+
+.hero-price {
+
+    color: #fff;
+
+    font-size: 20px;
+
+    font-weight: 500;
+
+}
+
+
+/* Description */
+
+.hero-description {
+
+    color: #fff;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    line-height: 1.6;
+
+}
+
+
+/* =====================================================
+   8. REUSABLE EMAIL FORMS
+===================================================== */
+
+.email-form {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) auto;
+
+    gap: 10px;
+
+    width: 100%;
+
+    max-width: 650px;
+
+    margin-top: 8px;
+
+}
+
+
+/* Email Input */
+
+.email-form input {
+
+    width: 100%;
+
+    min-width: 0;
+
+    height: 56px;
+
+    padding: 0 16px;
+
+    border: 1px solid var(--color-border);
+
+    border-radius: 4px;
+
+    outline: none;
+
+    background-color: rgba(32, 32, 32, 0.92);
+
+    color: #fff;
+
+    font-size: 15px;
+
+}
+
+
+.email-form input::placeholder {
+
+    color: #aaa;
+
+}
+
+
+.email-form input:focus {
+
+    border-color: #fff;
+
+}
+
+
+/* Submit Button */
+
+.email-form button {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 190px;
+
+    min-height: 56px;
+
+    padding: 0 20px;
+
+    border: 0;
+
+    border-radius: 4px;
+
+    background-color: var(--color-brand);
+
+    color: #fff;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+
+}
+
+
+.email-form button:hover {
+
+    background-color: var(--color-brand-hover);
+
+}
+
+
+.email-form button img {
+
+    width: 20px;
+
+    height: 20px;
+
+    object-fit: contain;
+
+}
+
+
+/* =====================================================
+   9. TRENDING NOW POSTERS
+===================================================== */
+
+.trending-section {
+
+    width: 100%;
+
+    max-width: var(--page-width);
+
+    margin: 25px auto 65px;
+
+    padding: 0 20px;
+
+}
+
+
+.trending-section h2,
+.reasons-section > h2,
+.faq-section > h2 {
+
+    margin-bottom: 22px;
+
+    color: #fff;
+
+    font-size: 25px;
+
+    font-weight: 600;
+
+}
+
+
+/* Poster List */
+
+.poster-list {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+
+    width: 100%;
+
+    padding: 12px 18px 25px;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+
+    list-style: none;
+
+    counter-reset: poster;
+
+    scroll-behavior: smooth;
+
+    scroll-snap-type: x mandatory;
+
+}
+
+
+/* Scrollbar */
+
+.poster-list::-webkit-scrollbar {
+
+    height: 6px;
+
+}
+
+
+.poster-list::-webkit-scrollbar-track {
+
+    border-radius: 10px;
+
+    background-color: #242424;
+
+}
+
+
+.poster-list::-webkit-scrollbar-thumb {
+
+    border-radius: 10px;
+
+    background-color: #555;
+
+}
+
+
+/* Individual Poster */
+
+.poster-item {
+
+    position: relative;
+
+    flex: 0 0 180px;
+
+    height: 265px;
+
+    border-radius: 8px;
+
+    counter-increment: poster;
+
+    scroll-snap-align: start;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+/* Automatic Poster Numbering */
+
+.poster-item::before {
+
+    content: counter(poster);
+
+    position: absolute;
+
+    z-index: 2;
+
+    left: -14px;
+
+    bottom: -12px;
+
+    color: #000;
+
+    font-size: 88px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    -webkit-text-stroke: 2px #fff;
+
+    pointer-events: none;
+
+}
+
+
+/* Poster Image */
+
+.poster-item img {
+
+    width: 100%;
+
+    height: 100%;
+
+    border-radius: 8px;
+
+    object-fit: cover;
+
+}
+
+
+/* Poster Hover */
+
+.poster-item:hover {
+
+    z-index: 3;
+
+    transform: scale(1.06);
+
+}
+
+
+/* =====================================================
+   10. MORE REASONS TO JOIN
+===================================================== */
+
+.reasons-section {
+
+    width: 100%;
+
+    max-width: var(--page-width);
+
+    margin: 0 auto 70px;
+
+    padding: 0 20px;
+
+}
+
+
+/* Cards Grid */
+
+.reasons-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 15px;
+
+    width: 100%;
+
+    list-style: none;
+
+}
+
+
+/* Individual Card */
+
+.reason-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 280px;
+
+    padding: 25px 20px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background: var(--card-gradient);
+
+    transition: transform 0.25s ease;
+
+}
+
+
+.reason-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+/* Card Heading */
+
+.reason-card h3 {
+
+    margin-bottom: 12px;
+
+    color: #fff;
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+}
+
+
+/* Card Description */
+
+.reason-card p {
+
+    color: #c4c4d0;
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+    line-height: 1.7;
+
+}
+
+
+/* Card Icon */
+
+.reason-icon {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 55px;
+
+    height: 55px;
+
+    margin-top: auto;
+
+    margin-left: auto;
+
+    padding-top: 15px;
+
+}
+
+
+.reason-icon img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+}
+
+
+/* =====================================================
+   11. FREQUENTLY ASKED QUESTIONS
+===================================================== */
+
+.faq-section {
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    margin: 0 auto 65px;
+
+    padding: 0 20px;
+
+}
+
+
+.faq-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+    width: 100%;
+
+}
+
+
+.faq-item {
+
+    width: 100%;
+
+    background-color: #2d2d2d;
+
+    transition: background-color 0.2s ease;
+
+}
+
+
+.faq-item:hover {
+
+    background-color: #414141;
+
+}
+
+
+/* FAQ Question */
+
+.faq-item summary {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    min-height: 75px;
+
+    padding: 20px 65px 20px 24px;
+
+    color: #fff;
+
+    font-size: 19px;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    list-style: none;
+
+    cursor: pointer;
+
+}
+
+
+.faq-item summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+/* Plus Icon */
+
+.faq-item summary::after {
+
+    content: "+";
+
+    position: absolute;
+
+    top: 50%;
+
+    right: 24px;
+
+    transform: translateY(-50%);
+
+    font-size: 35px;
+
+    font-weight: 300;
+
+    line-height: 1;
+
+}
+
+
+/* Open FAQ Icon */
+
+.faq-item[open] summary::after {
+
+    content: "×";
+
+}
+
+
+/* FAQ Answer */
+
+.faq-item p {
+
+    padding: 20px 24px 25px;
+
+    border-top: 1px solid #000;
+
+    color: #fff;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =====================================================
+   12. BOTTOM MEMBERSHIP SECTION
+===================================================== */
+
+.bottom-membership {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    width: 100%;
+
+    max-width: var(--page-width);
+
+    margin: 0 auto 75px;
+
+    padding: 0 20px;
+
+    text-align: center;
+
+}
+
+
+.bottom-membership h2 {
+
+    max-width: 750px;
+
+    color: #fff;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 1.7;
+
+}
+
+
+.bottom-membership .email-form {
+
+    margin-top: 20px;
+
+}
+
+
+/* =====================================================
+   13. SITE FOOTER
+===================================================== */
+
+.site-footer {
+
+    width: 100%;
+
+    padding: 65px 25px 40px;
+
+    border-top: 1px solid #292929;
+
+    background-color: #000;
+
+    color: var(--color-text-muted);
+
+}
+
+
+.footer-inner {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+}
+
+
+/* Contact Information */
+
+.footer-contact p {
+
+    color: var(--color-text-muted);
+
+    font-size: 15px;
+
+}
+
+
+.footer-contact a,
+.footer-links a {
+
+    color: var(--color-text-muted);
+
+    text-decoration: underline;
+
+    transition: color 0.2s ease;
+
+}
+
+
+.footer-contact a:hover,
+.footer-links a:hover {
+
+    color: #fff;
+
+}
+
+
+/* Footer Navigation */
+
+.footer-navigation {
+
+    width: 100%;
+
+}
+
+
+.footer-links {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    column-gap: 25px;
+
+    row-gap: 18px;
+
+    width: 100%;
+
+    list-style: none;
+
+}
+
+
+.footer-links li {
+
+    min-width: 0;
+
+}
+
+
+.footer-links a {
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+    line-height: 1.6;
+
+}
+
+
+/* Footer Language */
+
+.footer-language {
+
+    width: 125px;
+
+    height: 38px;
+
+}
+
+
+/* Country */
+
+.footer-country p {
+
+    color: var(--color-text-muted);
+
+    font-size: 13px;
+
+}
+
+
+/* reCAPTCHA Information */
+
+.footer-recaptcha p {
+
+    padding-top: 5px;
+
+    color: #777;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =====================================================
+   14. TABLET RESPONSIVE
+   Screens up to 950px
+===================================================== */
+
+@media (max-width: 950px) {
+
+
+    /* Reasons Cards */
+
+    .reasons-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+    .reason-card {
+
+        min-height: 245px;
+
+    }
+
+
+    /* Footer */
+
+    .footer-links {
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        column-gap: 20px;
+
+    }
+
+}
+
+
+/* =====================================================
+   15. MOBILE RESPONSIVE
+   Screens up to 600px
+===================================================== */
+
+@media (max-width: 600px) {
+
+
+    /* Header */
+
+    .site-header,
+    .header-inner {
+
+        min-height: 70px;
+
+    }
+
+
+    .header-inner {
+
+        padding: 0 15px;
+
+    }
+
+
+    .brand {
+
+        width: 115px;
+
+        height: 42px;
+
+    }
+
+
+    .header-actions {
+
+        gap: 9px;
+
+    }
+
+
+    .language-control {
+
+        min-width: 105px;
+
+        height: 33px;
+
+        gap: 5px;
+
+        padding: 0 6px;
+
+    }
+
+
+    .language-icon {
+
+        width: 14px;
+
+        height: 14px;
+
+    }
+
+
+    #header-language {
+
+        font-size: 12px;
+
+    }
+
+
+    .sign-in {
+
+        padding: 7px 11px;
+
+        font-size: 12px;
+
+    }
+
+
+    /* Hero Background */
+
+    .hero-background {
+
+        min-height: 0;
+
+        padding: 65px 0 45px;
+
+        background-position: center top;
+
+    }
+
+
+    .hero {
+
+        min-height: 390px;
+
+        padding: 45px 18px;
+
+    }
+
+
+    .hero-content {
+
+        gap: 14px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: clamp(30px, 8vw, 40px);
+
+    }
+
+
+    .hero-price {
+
+        font-size: 17px;
+
+    }
+
+
+    .hero-description {
+
+        font-size: 13px;
+
+    }
+
+
+    /* Email Forms */
+
+    .email-form {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+    }
+
+
+    .email-form input {
+
+        height: 52px;
+
+        font-size: 14px;
+
+    }
+
+
+    .email-form button {
+
+        width: 100%;
+
+        min-height: 52px;
+
+        font-size: 16px;
+
+    }
+
+
+    /* Trending Posters */
+
+    .trending-section {
+
+        margin: 20px auto 50px;
+
+        padding: 0 15px;
+
+    }
+
+
+    .trending-section h2,
+    .reasons-section > h2,
+    .faq-section > h2 {
+
+        margin-bottom: 17px;
+
+        font-size: 21px;
+
+    }
+
+
+    .poster-list {
+
+        gap: 20px;
+
+        padding: 10px 14px 22px;
+
+    }
+
+
+    .poster-item {
+
+        flex-basis: 135px;
+
+        height: 205px;
+
+    }
+
+
+    .poster-item::before {
+
+        left: -10px;
+
+        bottom: -9px;
+
+        font-size: 65px;
+
+    }
+
+
+    /* Reasons Cards */
+
+    .reasons-section {
+
+        margin-bottom: 50px;
+
+        padding: 0 15px;
+
+    }
+
+
+    .reasons-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+    }
+
+
+    .reason-card {
+
+        min-height: 220px;
+
+        padding: 22px 18px;
+
+    }
+
+
+    .reason-card h3 {
+
+        font-size: 18px;
+
+    }
+
+
+    .reason-card p {
+
+        font-size: 13px;
+
+    }
+
+
+    /* FAQ */
+
+    .faq-section {
+
+        margin-bottom: 50px;
+
+        padding: 0 15px;
+
+    }
+
+
+    .faq-item summary {
+
+        min-height: 68px;
+
+        padding: 18px 55px 18px 17px;
+
+        font-size: 16px;
+
+    }
+
+
+    .faq-item summary::after {
+
+        right: 17px;
+
+        font-size: 30px;
+
+    }
+
+
+    .faq-item p {
+
+        padding: 17px;
+
+        font-size: 14px;
+
+    }
+
+
+    /* Bottom Membership */
+
+    .bottom-membership {
+
+        margin-bottom: 50px;
+
+        padding: 0 15px;
+
+    }
+
+
+    .bottom-membership h2 {
+
+        font-size: 14px;
+
+    }
+
+
+    /* Footer */
+
+    .site-footer {
+
+        padding: 45px 20px 30px;
+
+    }
+
+
+    .footer-inner {
+
+        gap: 25px;
+
+    }
+
+
+    .footer-contact p {
+
+        font-size: 14px;
+
+    }
+
+
+    .footer-links {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        column-gap: 15px;
+
+        row-gap: 16px;
+
+    }
+
+
+    .footer-links a {
+
+        font-size: 12px;
+
+    }
+
+
+    .footer-language {
+
+        width: 115px;
+
+        height: 35px;
+
+    }
+
+
+    .footer-country p {
+
+        font-size: 12px;
+
+    }
+
+
+    .footer-recaptcha p {
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+/* =====================================================
+   16. VERY SMALL MOBILE DEVICES
+   Screens up to 360px
+===================================================== */
+
+@media (max-width: 360px) {
+
+
+    .brand {
+
+        width: 95px;
+
+    }
+
+
+    .header-actions {
+
+        gap: 6px;
+
+    }
+
+
+    .language-control {
+
+        min-width: 95px;
+
+    }
+
+
+    .sign-in {
+
+        padding: 7px 9px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 29px;
+
+    }
+
+
+    .site-footer {
+
+        padding-right: 15px;
+
+        padding-left: 15px;
+
+    }
+
+
+    .footer-links {
+
+        column-gap: 10px;
+
+    }
+
+
+    .footer-links a {
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+/* =====================================================
+   17. ACCESSIBILITY: REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
+
+
+
+/* =========================================
+   18. POSTER DRAG INTERACTION
+========================================= */
+
+.poster-list {
+
+    cursor: grab;
+
+    user-select: none;
+
+    -webkit-user-select: none;
+
+}
+
+
+.poster-list.is-dragging {
+
+    cursor: grabbing;
+
+    scroll-behavior: auto;
+
+    scroll-snap-type: none;
+
+}
+
+
+.poster-list.is-dragging img {
+
+    pointer-events: none;
+
+}
+
+
+
+/* =========================================
+   19. EMAIL FORM FEEDBACK
+========================================= */
+
+.form-feedback {
+
+    width: 100%;
+
+    max-width: 650px;
+
+    margin-top: 10px;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    text-align: left;
+
+}
+
+
+.form-feedback.error {
+
+    color: #ff6b6b;
+
+}
+
+
+.form-feedback.success {
+
+    color: #46d369;
+
+}
+
+
+
+/* =========================================
+   20. POSTER RAIL ACCESSIBILITY
+========================================= */
+
+.poster-list:focus-visible {
+
+    outline: 2px solid #ffffff;
+
+    outline-offset: 4px;
+
+}
+
+
+.poster-list img {
+
+    -webkit-user-drag: none;
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .poster-list {
+
+        scroll-behavior: auto;
+
+    }
+
+
+    .poster-list .poster-item {
+
+        transition: none;
+
+    }
+
+}

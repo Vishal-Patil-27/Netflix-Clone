@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Payment confirmation for your membership demo.">
+
+    <title>Payment Successful | Netflix</title>
+
+    <!-- FAVICON -->
+    <link
+        rel="icon"
+        type="image/png"
+        href="/Client/Assets/Icons/Logo/02. N Icon.png"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="/Client/Assets/CSS/Outer/04. PaymentSuccessed.css"
+    >
+
+    <!-- JAVASCRIPT -->
+    <script
+        src="/Client/Assets/JS/Outer/04. PaymentSuccessed.js"
+        defer
+    ></script>
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="header">
+
+        <a
+            href="/Client/Pages/Outer/02. Membership.html"
+            class="logo-link"
+            aria-label="Netflix Membership Home"
+        >
+
+            <img
+                src="/Client/Assets/Icons/Logo/01. Icon .png"
+                alt="Netflix"
+                class="logo"
+            >
+
+        </a>
+
+
+        <span class="secure-label">
+
+            <span class="lock-icon" aria-hidden="true">🔒</span>
+
+            Secure Checkout
+
+        </span>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="success-container">
+
+        <section class="success-card" id="successCard">
+
+            <!-- SUCCESS ANIMATION -->
+
+            <div class="success-icon-wrapper">
+
+                <div class="success-circle">
+
+                    <svg
+                        class="success-check"
+                        viewBox="0 0 52 52"
+                        aria-hidden="true"
+                    >
+
+                        <path
+                            d="M14 27 L22 35 L39 17"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="4"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        ></path>
+
+                    </svg>
+
+                </div>
+
+            </div>
+
+
+            <!-- SUCCESS MESSAGE -->
+
+            <div class="success-heading">
+
+                <span class="success-label">
+                    PAYMENT CONFIRMED
+                </span>
+
+                <h1>You're all set!</h1>
+
+                <p>
+                    Your membership setup is complete.
+                    Get ready to enjoy unlimited entertainment.
+                </p>
+
+            </div>
+
+
+            <!-- CONFIRMATION DETAILS -->
+
+            <div class="confirmation-box">
+
+                <div class="confirmation-header">
+
+                    <div>
+
+                        <span class="small-label">
+                            MEMBERSHIP DETAILS
+                        </span>
+
+                        <h2 id="successPlan">
+                            Premium Plan
+                        </h2>
+
+                    </div>
+
+
+                    <span class="status-badge">
+
+                        <span class="status-dot"></span>
+
+                        Successful
+
+                    </span>
+
+                </div>
+
+
+                <div class="details-divider"></div>
+
+
+                <div class="detail-row">
+
+                    <span>Order ID</span>
+
+                    <strong id="orderId">
+                        NX-000000
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Billing cycle</span>
+
+                    <strong id="successBilling">
+                        Monthly
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Payment method</span>
+
+                    <strong id="successMethod">
+                        UPI
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Membership amount</span>
+
+                    <strong id="successAmount">
+                        ₹499
+                    </strong>
+
+                </div>
+
+
+                <div class="details-divider"></div>
+
+
+                <div class="total-row">
+
+                    <div>
+
+                        <strong>Total</strong>
+
+                        <span>Demo transaction</span>
+
+                    </div>
+
+
+                    <strong id="successTotal">
+                        ₹499
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- NEXT STEP -->
+
+            <div class="next-step">
+
+                <h3>What's next?</h3>
+
+                <p>
+                    Choose your profile and start exploring
+                    movies and TV shows.
+                </p>
+
+            </div>
+
+
+            <!-- CONTINUE BUTTON -->
+
+            <button
+                class="continue-button"
+                id="continueButton"
+                type="button"
+            >
+
+                Continue to Profiles
+
+                <span aria-hidden="true">→</span>
+
+            </button>
+
+
+            <!-- DISCLAIMER -->
+
+            <p class="demo-disclaimer">
+
+                This is a simulated checkout confirmation.
+                No real payment or subscription has been created.
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <p>
+            Questions? Contact us.
+        </p>
+
+
+        <div class="footer-links">
+
+            <a href="#">FAQ</a>
+
+            <a href="#">Help Centre</a>
+
+            <a href="#">Terms of Use</a>
+
+            <a href="#">Privacy</a>
+
+        </div>
+
+
+        <p class="footer-copy">
+
+            This is an independent Netflix-inspired portfolio project.
+            It is not affiliated with Netflix.
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

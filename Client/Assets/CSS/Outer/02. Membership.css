@@ -1,0 +1,957 @@
+
+/* =========================================
+   NETFLIX MEMBERSHIP PAGE
+   RESPONSIVE CSS
+========================================= */
+
+
+/* =========================================
+   1. ROOT VARIABLES & RESET
+========================================= */
+
+:root {
+    --bg: #141414;
+    --bg-dark: #0b0b0b;
+    --card: #1f1f1f;
+    --card-hover: #292929;
+
+    --primary: #e50914;
+    --primary-hover: #b80710;
+
+    --white: #ffffff;
+    --muted: #b3b3b3;
+    --border: #333333;
+
+    --success: #46d369;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1200px, 92%);
+    margin-inline: auto;
+}
+
+
+/* =========================================
+   2. HEADER & NAVIGATION
+========================================= */
+
+.header {
+    width: 100%;
+    background: rgba(20, 20, 20, 0.97);
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    min-height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo {
+    width: 125px;
+    height: auto;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--white);
+}
+
+.login-btn {
+    display: inline-block;
+
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 9px 22px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+    background: var(--primary-hover);
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+    text-align: center;
+    padding: 85px 0 55px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--primary);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.15;
+    font-weight: 900;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-description {
+    max-width: 570px;
+    margin: 0 auto;
+
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   4. BILLING TOGGLE
+========================================= */
+
+.billing-switch {
+    margin-top: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+}
+
+.billing-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--muted);
+    font-size: 14px;
+
+    transition: color 0.3s ease;
+}
+
+.billing-label.active {
+    color: var(--white);
+    font-weight: 700;
+}
+
+.discount-badge {
+    background: #163d28;
+    color: var(--success);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+.toggle-btn {
+    width: 52px;
+    height: 27px;
+
+    padding: 4px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: var(--primary);
+
+    display: flex;
+    align-items: center;
+
+    transition: background 0.3s ease;
+}
+
+.toggle-circle {
+    width: 19px;
+    height: 19px;
+
+    background: var(--white);
+    border-radius: 50%;
+
+    transition: transform 0.3s ease;
+}
+
+.toggle-btn.yearly {
+    background: #555555;
+}
+
+.toggle-btn.yearly .toggle-circle {
+    transform: translateX(25px);
+}
+
+.toggle-btn:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   5. SECTION HEADING
+========================================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   6. MEMBERSHIP PLANS
+========================================= */
+
+.plans-section {
+    padding: 35px 0 80px;
+}
+
+.plans-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.plan-card {
+    position: relative;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    padding: 28px 21px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-7px);
+
+    background: var(--card-hover);
+
+    border-color: var(--primary);
+}
+
+.plan-card.popular {
+    border: 2px solid var(--primary);
+}
+
+
+/* Popular badge */
+
+.popular-badge {
+    position: absolute;
+
+    top: -15px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    white-space: nowrap;
+
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 5px 15px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* Plan title */
+
+.plan-header h3 {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.plan-header p {
+    color: var(--muted);
+
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+
+/* Plan price */
+
+.price {
+    display: flex;
+    align-items: baseline;
+
+    margin-top: 25px;
+}
+
+.currency {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.amount {
+    font-size: 42px;
+    font-weight: 900;
+
+    letter-spacing: -1px;
+}
+
+.period {
+    color: var(--muted);
+
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+.billing-note {
+    color: var(--muted);
+
+    font-size: 11px;
+
+    margin-bottom: 22px;
+}
+
+
+/* Plan button */
+
+.plan-btn {
+    display: block;
+
+    width: 100%;
+
+    text-align: center;
+
+    background: transparent;
+    color: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    padding: 12px 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+
+    transition: all 0.3s ease;
+}
+
+.plan-btn:hover {
+    background: var(--white);
+    color: #000000;
+    border-color: var(--white);
+}
+
+.primary-btn {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.primary-btn:hover {
+    background: var(--primary-hover);
+    color: var(--white);
+    border-color: var(--primary-hover);
+}
+
+
+/* Plan features */
+
+.feature-list {
+    list-style: none;
+}
+
+.feature-list li {
+    color: #dddddd;
+
+    font-size: 12px;
+
+    margin: 14px 0;
+
+    line-height: 1.6;
+}
+
+.feature-list li.disabled {
+    color: #686868;
+}
+
+.pricing-disclaimer {
+    text-align: center;
+
+    color: var(--muted);
+
+    font-size: 11px;
+
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   7. FEATURES SECTION
+========================================= */
+
+.features-section {
+    padding: 70px 0;
+}
+
+.features-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.feature-box {
+    background: var(--card);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    padding: 30px 20px;
+
+    transition: all 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--primary);
+    background: var(--card-hover);
+}
+
+.feature-icon {
+    display: inline-block;
+    font-size: 32px;
+}
+
+.feature-box h3 {
+    font-size: 17px;
+    font-weight: 700;
+
+    margin: 15px 0 8px;
+}
+
+.feature-box p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   8. COMPARISON TABLE
+========================================= */
+
+.comparison-section {
+    padding: 65px 0;
+}
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+
+    border-collapse: collapse;
+
+    text-align: center;
+}
+
+thead {
+    background: var(--card);
+}
+
+th,
+td {
+    padding: 17px;
+
+    border-bottom: 1px solid var(--border);
+
+    font-size: 13px;
+}
+
+thead th {
+    color: var(--primary);
+    font-weight: 800;
+}
+
+tbody th {
+    text-align: left;
+
+    color: var(--muted);
+    font-weight: 600;
+}
+
+tbody td {
+    color: #dddddd;
+}
+
+tbody tr:last-child th,
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================
+   9. FAQ SECTION
+========================================= */
+
+.faq-section {
+    padding: 70px 0;
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: var(--card);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    margin-bottom: 12px;
+
+    padding: 18px 22px;
+
+    transition: background 0.3s ease;
+}
+
+.faq-item:hover {
+    background: var(--card-hover);
+}
+
+.faq-item summary {
+    position: relative;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    list-style: none;
+
+    padding-right: 25px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+
+    position: absolute;
+    right: 0;
+    top: -3px;
+
+    font-size: 24px;
+    font-weight: 400;
+
+    color: var(--white);
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   10. CTA SECTION
+========================================= */
+
+.cta-section {
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #281010,
+        #171010
+    );
+
+    border: 1px solid #502020;
+    border-radius: 15px;
+
+    margin-bottom: 80px;
+}
+
+.cta-section h2 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.cta-section p {
+    color: var(--muted);
+
+    margin: 12px 0 25px;
+
+    font-size: 14px;
+}
+
+.cta-btn {
+    display: inline-block;
+
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 13px 25px;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+    background: var(--primary-hover);
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.footer {
+    border-top: 1px solid var(--border);
+
+    padding: 30px 0;
+
+    background: var(--bg-dark);
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 12px;
+
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--white);
+}
+
+
+/* =========================================
+   12. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .plans-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .plan-card {
+        padding: 30px 25px;
+    }
+
+}
+
+
+/* =========================================
+   13. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: 65px;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .login-btn {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 0 40px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .billing-switch {
+        gap: 10px;
+    }
+
+    .billing-label {
+        font-size: 12px;
+    }
+
+    .discount-badge {
+        font-size: 9px;
+        padding: 3px 6px;
+    }
+
+    .plans-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .plan-card {
+        padding: 30px 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .features-section,
+    .faq-section {
+        padding: 50px 0;
+    }
+
+    .comparison-section {
+        padding: 45px 0;
+    }
+
+    .cta-section {
+        padding: 45px 18px;
+        margin-bottom: 50px;
+    }
+
+    .cta-section h2 {
+        font-size: 25px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* =========================================
+   14. EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .billing-switch {
+        gap: 7px;
+    }
+
+    .billing-label {
+        font-size: 11px;
+    }
+
+    .discount-badge {
+        font-size: 8px;
+    }
+
+    .amount {
+        font-size: 36px;
+    }
+
+    .plan-card {
+        padding: 25px 18px;
+    }
+
+}
+
+
+/* =========================================
+   15. ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   16. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        scroll-behavior: auto !important;
+
+        transition-duration: 0.01ms !important;
+
+        animation-duration: 0.01ms !important;
+
+    }
+
+}

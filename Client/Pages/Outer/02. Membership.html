@@ -1,0 +1,775 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Choose your Netflix membership plan.">
+
+    <meta name="theme-color" content="#141414">
+
+    <title>Choose Your Plan | Netflix</title>
+
+    <!-- FAVICON -->
+    <link rel="icon"
+        type="image/png"
+        href="/Client/Assets/Icons/Logo/02. N Icon.png">
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet"
+        href="/Client/Assets/CSS/Outer/02. Membership.css">
+
+    <!-- EXTERNAL JAVASCRIPT -->
+    <script
+        src="/Client/Assets/JS/Outer/02. Membership.js"
+        defer>
+    </script>
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="/Client/Pages/Outer/02. Membership.html"
+                class="logo-link">
+
+                <img
+                    src="/Client/Assets/Icons/Logo/01. Icon .png"
+                    alt="Netflix"
+                    class="logo">
+
+            </a>
+
+            <div class="nav-links">
+
+                <a href="#plans">Membership</a>
+                <a href="#features">Features</a>
+                <a href="#faq">FAQ</a>
+
+            </div>
+
+            <a href="/Client/Pages/Outer/01. Sign_in.html"
+                class="login-btn">
+
+                Sign In
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section class="hero container">
+
+            <span class="eyebrow">
+                UNLIMITED ENTERTAINMENT
+            </span>
+
+            <h1>
+                Choose Your
+                <span>Perfect Plan</span>
+            </h1>
+
+            <p class="hero-description">
+
+                Enjoy unlimited movies, TV shows and exclusive
+                Netflix Originals. Watch anytime, anywhere.
+
+            </p>
+
+
+            <!-- BILLING TOGGLE -->
+
+            <div class="billing-switch">
+
+                <span
+                    class="billing-label active"
+                    id="monthlyLabel">
+
+                    Monthly
+
+                </span>
+
+
+                <button
+                    class="toggle-btn"
+                    id="billingToggle"
+                    type="button"
+                    aria-label="Switch to yearly billing"
+                    aria-pressed="false">
+
+                    <span class="toggle-circle"></span>
+
+                </button>
+
+
+                <span
+                    class="billing-label"
+                    id="yearlyLabel">
+
+                    Yearly
+
+                    <span class="discount-badge">
+                        SAVE 20%
+                    </span>
+
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             MEMBERSHIP PLANS
+        ====================================== -->
+
+        <section
+            class="plans-section container"
+            id="plans">
+
+            <div class="section-heading">
+
+                <h2>Choose Your Membership</h2>
+
+                <p>
+                    Select the entertainment experience that suits you.
+                </p>
+
+            </div>
+
+
+            <div class="plans-grid">
+
+
+                <!-- BASIC PLAN -->
+
+                <article class="plan-card">
+
+                    <div class="plan-header">
+
+                        <h3>Basic</h3>
+
+                        <p>For casual viewers</p>
+
+                    </div>
+
+
+                    <div class="price">
+
+                        <span class="currency">₹</span>
+
+                        <span
+                            class="amount"
+                            data-monthly="149"
+                            data-yearly="119">
+
+                            149
+
+                        </span>
+
+                        <span class="period">/month</span>
+
+                    </div>
+
+
+                    <p class="billing-note">
+                        Billed monthly
+                    </p>
+
+
+                    <a
+                        href="/Client/Pages/Outer/03. AccountMebmbership.html"
+                        class="plan-btn"
+                        data-plan="basic">
+
+                        Choose Basic
+
+                    </a>
+
+
+                    <ul class="feature-list">
+
+                        <li>✓ Unlimited movies and shows</li>
+                        <li>✓ 720p HD quality</li>
+                        <li>✓ 1 device at a time</li>
+                        <li>✓ Mobile and tablet</li>
+                        <li class="disabled">✕ 4K Ultra HD</li>
+                        <li class="disabled">✕ Downloads</li>
+
+                    </ul>
+
+                </article>
+
+
+
+                <!-- STANDARD PLAN -->
+
+                <article class="plan-card popular">
+
+                    <div class="popular-badge">
+                        MOST POPULAR
+                    </div>
+
+
+                    <div class="plan-header">
+
+                        <h3>Standard</h3>
+
+                        <p>For everyday entertainment</p>
+
+                    </div>
+
+
+                    <div class="price">
+
+                        <span class="currency">₹</span>
+
+                        <span
+                            class="amount"
+                            data-monthly="299"
+                            data-yearly="239">
+
+                            299
+
+                        </span>
+
+                        <span class="period">/month</span>
+
+                    </div>
+
+
+                    <p class="billing-note">
+                        Billed monthly
+                    </p>
+
+
+                    <a
+                        href="/Client/Pages/Outer/03. AccountMebmbership.html"
+                        class="plan-btn primary-btn"
+                        data-plan="standard">
+
+                        Choose Standard
+
+                    </a>
+
+
+                    <ul class="feature-list">
+
+                        <li>✓ Unlimited movies and shows</li>
+                        <li>✓ Full HD 1080p</li>
+                        <li>✓ 2 devices at a time</li>
+                        <li>✓ Mobile, tablet and TV</li>
+                        <li>✓ Downloads available</li>
+                        <li class="disabled">✕ 4K Ultra HD</li>
+
+                    </ul>
+
+                </article>
+
+
+
+                <!-- PREMIUM PLAN -->
+
+                <article class="plan-card">
+
+                    <div class="plan-header">
+
+                        <h3>Premium</h3>
+
+                        <p>For the ultimate experience</p>
+
+                    </div>
+
+
+                    <div class="price">
+
+                        <span class="currency">₹</span>
+
+                        <span
+                            class="amount"
+                            data-monthly="499"
+                            data-yearly="399">
+
+                            499
+
+                        </span>
+
+                        <span class="period">/month</span>
+
+                    </div>
+
+
+                    <p class="billing-note">
+                        Billed monthly
+                    </p>
+
+
+                    <a
+                        href="/Client/Pages/Outer/03. AccountMebmbership.html"
+                        class="plan-btn"
+                        data-plan="premium">
+
+                        Choose Premium
+
+                    </a>
+
+
+                    <ul class="feature-list">
+
+                        <li>✓ Unlimited movies and shows</li>
+                        <li>✓ 4K Ultra HD + HDR</li>
+                        <li>✓ 4 devices at a time</li>
+                        <li>✓ All supported devices</li>
+                        <li>✓ Downloads available</li>
+                        <li>✓ Dolby Atmos on supported titles</li>
+
+                    </ul>
+
+                </article>
+
+
+
+                <!-- FAMILY PLAN -->
+
+                <article class="plan-card">
+
+                    <div class="plan-header">
+
+                        <h3>Family</h3>
+
+                        <p>Entertainment for everyone</p>
+
+                    </div>
+
+
+                    <div class="price">
+
+                        <span class="currency">₹</span>
+
+                        <span
+                            class="amount"
+                            data-monthly="699"
+                            data-yearly="559">
+
+                            699
+
+                        </span>
+
+                        <span class="period">/month</span>
+
+                    </div>
+
+
+                    <p class="billing-note">
+                        Billed monthly
+                    </p>
+
+
+                    <a
+                        href="/Client/Pages/Outer/03. AccountMebmbership.html"
+                        class="plan-btn"
+                        data-plan="family">
+
+                        Choose Family
+
+                    </a>
+
+
+                    <ul class="feature-list">
+
+                        <li>✓ Unlimited movies and shows</li>
+                        <li>✓ 4K Ultra HD + HDR</li>
+                        <li>✓ 6 devices at a time</li>
+                        <li>✓ Up to 5 profiles</li>
+                        <li>✓ Downloads available</li>
+                        <li>✓ Parental controls</li>
+
+                    </ul>
+
+                </article>
+
+
+            </div>
+
+
+            <p class="pricing-disclaimer">
+
+                Demo pricing for this portfolio project.
+                These are not official Netflix subscription prices.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =====================================
+             FEATURES SECTION
+        ====================================== -->
+
+        <section
+            class="features-section container"
+            id="features">
+
+            <div class="section-heading">
+
+                <h2>Why Choose Netflix?</h2>
+
+                <p>
+                    Experience entertainment without limits.
+                </p>
+
+            </div>
+
+
+            <div class="features-grid">
+
+
+                <article class="feature-box">
+
+                    <span class="feature-icon">🎬</span>
+
+                    <h3>Unlimited Entertainment</h3>
+
+                    <p>
+                        Discover movies, TV shows and exclusive originals.
+                    </p>
+
+                </article>
+
+
+
+                <article class="feature-box">
+
+                    <span class="feature-icon">📺</span>
+
+                    <h3>Watch Anywhere</h3>
+
+                    <p>
+                        Enjoy entertainment across your supported devices.
+                    </p>
+
+                </article>
+
+
+
+                <article class="feature-box">
+
+                    <span class="feature-icon">⚡</span>
+
+                    <h3>Premium Quality</h3>
+
+                    <p>
+                        Enjoy stunning video and sound quality.
+                    </p>
+
+                </article>
+
+
+
+                <article class="feature-box">
+
+                    <span class="feature-icon">🔒</span>
+
+                    <h3>Secure Experience</h3>
+
+                    <p>
+                        Manage your account and profiles securely.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             COMPARISON TABLE
+        ====================================== -->
+
+        <section class="comparison-section container">
+
+            <div class="section-heading">
+
+                <h2>Compare Our Plans</h2>
+
+                <p>
+                    Find the membership that works best for you.
+                </p>
+
+            </div>
+
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th scope="col">Features</th>
+                            <th scope="col">Basic</th>
+                            <th scope="col">Standard</th>
+                            <th scope="col">Premium</th>
+                            <th scope="col">Family</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <tr>
+
+                            <th scope="row">Video Quality</th>
+
+                            <td>720p</td>
+                            <td>1080p</td>
+                            <td>4K</td>
+                            <td>4K</td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <th scope="row">Devices</th>
+
+                            <td>1</td>
+                            <td>2</td>
+                            <td>4</td>
+                            <td>6</td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <th scope="row">Downloads</th>
+
+                            <td>—</td>
+                            <td>✓</td>
+                            <td>✓</td>
+                            <td>✓</td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <th scope="row">HDR Support</th>
+
+                            <td>—</td>
+                            <td>—</td>
+                            <td>✓</td>
+                            <td>✓</td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <th scope="row">Profiles</th>
+
+                            <td>1</td>
+                            <td>2</td>
+                            <td>4</td>
+                            <td>5</td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             FAQ SECTION
+        ====================================== -->
+
+        <section
+            class="faq-section container"
+            id="faq">
+
+            <div class="section-heading">
+
+                <h2>Frequently Asked Questions</h2>
+
+                <p>
+                    Have questions? We have answers.
+                </p>
+
+            </div>
+
+
+            <div class="faq-list">
+
+
+                <details class="faq-item">
+
+                    <summary>What is Netflix?</summary>
+
+                    <p>
+                        Netflix is a streaming entertainment service
+                        offering movies, television shows and original content.
+                    </p>
+
+                </details>
+
+
+
+                <details class="faq-item">
+
+                    <summary>Can I change my membership plan?</summary>
+
+                    <p>
+                        Members can change eligible plans through
+                        their account settings.
+                    </p>
+
+                </details>
+
+
+
+                <details class="faq-item">
+
+                    <summary>Can I cancel my subscription?</summary>
+
+                    <p>
+                        Cancellation depends on the membership terms
+                        and subscription management system.
+                    </p>
+
+                </details>
+
+
+
+                <details class="faq-item">
+
+                    <summary>Can I watch on multiple devices?</summary>
+
+                    <p>
+                        The number of simultaneous devices depends
+                        on the selected plan.
+                    </p>
+
+                </details>
+
+
+
+                <details class="faq-item">
+
+                    <summary>Can I download movies?</summary>
+
+                    <p>
+                        Download availability depends on the plan,
+                        title and supported device.
+                    </p>
+
+                </details>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             FINAL CTA
+        ====================================== -->
+
+        <section class="cta-section container">
+
+            <h2>Ready to Start Watching?</h2>
+
+            <p>
+                Choose your plan and enjoy unlimited entertainment.
+            </p>
+
+            <a href="#plans" class="cta-btn">
+                Explore Plans
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+
+            <a
+                href="/Client/Pages/Outer/02. Membership.html"
+                class="logo-link">
+
+                <img
+                    src="/Client/Assets/Icons/Logo/01. Icon .png"
+                    alt="Netflix"
+                    class="logo">
+
+            </a>
+
+
+            <p>
+                Educational portfolio project.
+                Not affiliated with Netflix.
+            </p>
+
+
+            <div class="footer-links">
+
+                <a href="#">Privacy Policy</a>
+
+                <a href="#">Terms of Use</a>
+
+                <a href="#">Help Center</a>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>

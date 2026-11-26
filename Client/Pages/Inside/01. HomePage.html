@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic Meta Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover movies, TV shows and entertainment on Netflix India.">
+
+    <title>Netflix India - Watch Shows Online, Watch Movies Online</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="/Client/Assets/Icons/Logo/02. N Icon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/Client/Assets/CSS/Inside/01.HomePage.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- JavaScript -->
+    <script src="/Client/Assets/JS/Inside/01.HomePage.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- ======================================
+         HEADER SECTION
+    ======================================= -->
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <!-- Netflix Logo -->
+            <a href="/Client/Pages/Inside/01. HomePage.html"
+                class="brand"
+                aria-label="Netflix homepage">
+
+                <img
+                    src="/Client/Assets/Icons/Logo/01. Icon .png"
+                    alt="Netflix"
+                    id="logoN">
+
+            </a>
+
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+
+                <!-- Language Selector -->
+                <div class="language-control">
+
+                    <img
+                        src="/Client/Assets/Icons/Icons/Lanuage Icon.png"
+                        alt=""
+                        class="language-icon"
+                        aria-hidden="true">
+
+                    <label for="header-language" class="visually-hidden">
+                        Select language
+                    </label>
+
+                    <select name="header-language" id="header-language">
+
+                        <option value="English">English</option>
+                        <option value="Hindi">हिन्दी</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Sign In -->
+                <a href="/Client/Pages/Outer/01. Sign_in.html" class="sign-in">
+
+                    Sign In
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ======================================
+         MAIN CONTENT
+    ======================================= -->
+
+    <main id="main-content">
+
+
+        <!-- ==================================
+             HERO SECTION
+        =================================== -->
+
+        <div class="hero-background">
+
+            <section class="hero" id="home" aria-labelledby="hero-title">
+
+                <div class="hero-content">
+
+                    <h1 id="hero-title">
+                        Unlimited movies, shows, and more
+                    </h1>
+
+                    <p class="hero-price">
+                        Starts at ₹149. Cancel at any time.
+                    </p>
+
+                    <p class="hero-description">
+                        Ready to watch? Enter your email to create or
+                        restart your membership.
+                    </p>
+
+
+                    <!-- Hero Email Form -->
+                    <form class="email-form" action="#" method="post" novalidate>
+
+                        <label for="hero-email" class="visually-hidden">
+                            Email address
+                        </label>
+
+                        <input
+                            type="email"
+                            name="email"
+                            id="hero-email"
+                            placeholder="Email address"
+                            autocomplete="email"
+                            required>
+
+                        <button type="submit">
+
+                            Get Started
+
+                            <img
+                                src="/Client/Assets/Icons/Icons/right icon.png"
+                                alt=""
+                                aria-hidden="true">
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ==================================
+             TRENDING NOW SECTION
+        =================================== -->
+
+        <section class="trending-section" aria-labelledby="trending-title">
+
+            <h2 id="trending-title">
+                Trending Now
+            </h2>
+
+
+            <!-- Poster List -->
+            <ol class="poster-list"
+                tabindex="0"
+                aria-label="Trending movie posters">
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/01. Ramayan Poster.jpg"
+                        alt="Ramayan"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/02. Bahubali2 Poster.jpeg"
+                        alt="Baahubali 2"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/03. Chava Poster.jpeg"
+                        alt="Chhaava"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/04. Pushpa2 Poster.jpeg"
+                        alt="Pushpa 2"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/05. KGF Poster.jpg"
+                        alt="KGF"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/06. BhagmilkaBhag poster.jpeg"
+                        alt="Bhaag Milkha Bhaag"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/07. Sultan Poster.jpeg"
+                        alt="Sultan"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/08. Tholi Prema.jpg"
+                        alt="Tholi Prema"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/09. Bramhastra Poster.jpeg"
+                        alt="Brahmastra"
+                        loading="lazy">
+
+                </li>
+
+
+                <li class="poster-item">
+
+                    <img
+                        draggable="false"
+                        src="/Client/Assets/Images/Home Poster/10. Tanaji Poster.jpeg"
+                        alt="Tanhaji"
+                        loading="lazy">
+
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- ==================================
+             MORE REASONS TO JOIN
+        =================================== -->
+
+        <section class="reasons-section" aria-labelledby="reasons-title">
+
+            <h2 id="reasons-title">
+                More Reasons to Join
+            </h2>
+
+
+            <ul class="reasons-grid">
+
+
+                <!-- CARD 1 -->
+                <li>
+
+                    <article class="reason-card">
+
+                        <h3>
+                            Enjoy on your TV
+                        </h3>
+
+                        <p>
+                            Watch on smart TVs, PlayStation, Xbox,
+                            Chromecast, Apple TV, Blu-ray players
+                            and more.
+                        </p>
+
+                        <div class="reason-icon">
+
+                            <img
+                                src="/Client/Assets/Icons/Icons/Monitor Icon.png"
+                                alt=""
+                                aria-hidden="true"
+                                loading="lazy">
+
+                        </div>
+
+                    </article>
+
+                </li>
+
+
+                <!-- CARD 2 -->
+                <li>
+
+                    <article class="reason-card">
+
+                        <h3>
+                            Download your shows to watch offline
+                        </h3>
+
+                        <p>
+                            Save your favourites easily and always
+                            have something to watch.
+                        </p>
+
+                        <div class="reason-icon">
+
+                            <img
+                                src="/Client/Assets/Icons/Icons/DownloadIcon.png"
+                                alt=""
+                                aria-hidden="true"
+                                loading="lazy">
+
+                        </div>
+
+                    </article>
+
+                </li>
+
+
+                <!-- CARD 3 -->
+                <li>
+
+                    <article class="reason-card">
+
+                        <h3>
+                            Watch everywhere
+                        </h3>
+
+                        <p>
+                            Stream unlimited movies and TV shows
+                            on your phone, tablet, laptop and TV.
+                        </p>
+
+                        <div class="reason-icon">
+
+                            <img
+                                src="/Client/Assets/Icons/Icons/Celebrate.svg"
+                                alt=""
+                                aria-hidden="true"
+                                loading="lazy">
+
+                        </div>
+
+                    </article>
+
+                </li>
+
+
+                <!-- CARD 4 -->
+                <li>
+
+                    <article class="reason-card">
+
+                        <h3>
+                            Create profiles for kids
+                        </h3>
+
+                        <p>
+                            Give kids their own space with profiles
+                            made for their favourite characters
+                            and age-appropriate entertainment.
+                        </p>
+
+                        <div class="reason-icon">
+
+                            <img
+                                src="/Client/Assets/Icons/Icons/MacOS.png"
+                                alt=""
+                                aria-hidden="true"
+                                loading="lazy">
+
+                        </div>
+
+                    </article>
+
+                </li>
+
+
+            </ul>
+
+        </section>
+
+
+        <!-- ==================================
+             FREQUENTLY ASKED QUESTIONS
+        =================================== -->
+
+        <section class="faq-section" id="faq" aria-labelledby="faq-title">
+
+            <h2 id="faq-title">
+                Frequently Asked Questions
+            </h2>
+
+
+            <div class="faq-list">
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        What is Netflix?
+                    </summary>
+
+                    <p>
+                        Netflix is a streaming service where members
+                        can watch movies, TV shows, documentaries
+                        and other available entertainment.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        How much does Netflix cost?
+                    </summary>
+
+                    <p>
+                        Netflix offers different membership plans.
+                        The price depends on the plan and current
+                        pricing in your region.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        Where can I watch?
+                    </summary>
+
+                    <p>
+                        You can watch on supported smart TVs,
+                        smartphones, tablets, computers and
+                        streaming devices.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        How do I cancel?
+                    </summary>
+
+                    <p>
+                        Membership settings and cancellation options
+                        are managed through your account.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        What can I watch on Netflix?
+                    </summary>
+
+                    <p>
+                        The catalogue includes movies, TV series,
+                        documentaries and other content available
+                        in your region.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        Is Netflix good for kids?
+                    </summary>
+
+                    <p>
+                        Kids profiles and parental controls can help
+                        families manage the viewing experience.
+                    </p>
+
+                </details>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================
+             BOTTOM MEMBERSHIP SECTION
+        =================================== -->
+
+        <section class="bottom-membership"
+            aria-labelledby="bottom-membership-title">
+
+            <h2 id="bottom-membership-title">
+
+                Ready to watch? Enter your email to create
+                or restart your membership.
+
+            </h2>
+
+
+            <!-- Bottom Email Form -->
+            <form class="email-form" action="#" method="post" novalidate>
+
+                <label for="bottom-email" class="visually-hidden">
+                    Email address
+                </label>
+
+                <input
+                    type="email"
+                    name="email"
+                    id="bottom-email"
+                    placeholder="Email address"
+                    autocomplete="email"
+                    required>
+
+
+                <button type="submit">
+
+                    Get Started
+
+                    <img
+                        src="/Client/Assets/Icons/Icons/right icon.png"
+                        alt=""
+                        aria-hidden="true">
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ======================================
+         FOOTER SECTION
+    ======================================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+
+            <!-- Contact Information -->
+            <div class="footer-contact">
+
+                <p>
+                    Questions? Call
+
+                    <a href="tel:0008009191743">
+                        000-800-919-1743
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Footer Navigation -->
+            <nav class="footer-navigation" aria-label="Footer navigation">
+
+                <ul class="footer-links">
+
+                    <li><a href="#faq">FAQ</a></li>
+
+                    <li><a href="#">Account</a></li>
+
+                    <li><a href="#">Media Center</a></li>
+
+                    <li><a href="#">Investor Relations</a></li>
+
+                    <li><a href="#">Jobs</a></li>
+
+                    <li><a href="#">Ways to Watch</a></li>
+
+                    <li><a href="#">Terms of Use</a></li>
+
+                    <li><a href="#">Privacy</a></li>
+
+                    <li><a href="#">Cookie Preferences</a></li>
+
+                    <li><a href="#">Corporate Information</a></li>
+
+                    <li><a href="#">Contact Us</a></li>
+
+                    <li><a href="#">Speed Test</a></li>
+
+                    <li><a href="#">Legal Notices</a></li>
+
+                    <li><a href="#">Only on Netflix</a></li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Footer Language Selector -->
+            <div class="footer-language">
+
+                <img
+                    src="/Client/Assets/Icons/Icons/Lanuage Icon.png"
+                    alt=""
+                    aria-hidden="true">
+
+                <label for="footer-language-select" class="visually-hidden">
+                    Select footer language
+                </label>
+
+                <select
+                    name="footer-language"
+                    id="footer-language-select">
+
+                    <option value="English">English</option>
+
+                    <option value="Hindi">हिन्दी</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Country Information -->
+            <div class="footer-country">
+
+                <p>
+                    Netflix India
+                </p>
+
+            </div>
+
+
+            <!-- reCAPTCHA Information -->
+            <div class="footer-recaptcha">
+
+                <p>
+                    This page may use Google reCAPTCHA
+                    to help protect forms from spam.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
